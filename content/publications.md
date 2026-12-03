@@ -1,3 +1,9 @@
+- Narushima Y, Saylor J, Saito S, Zhou J, Kawano H, Anwar S, Oba H, Huezo R, Okano M, Matsuda H, Kawatani M, Honda K, Osada H, Kikuchi Y, **Masahito Ohue**, Ishibashi M, Arai T, Inoue M, Arai MA: Targeting Mitochondrial Redox Signaling Promotes Neuroregeneration and Functional Recovery in a Multiple Sclerosis Model, *Advanced Science, e78560, 2026*. doi: 10.1002/advs.78560
+  [ [Journal Website](https://doi.org/10.1002/advs.78560) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/42960836/) ]
+
+- Kairi Furui, Shinji Soga, Rika Yamazaki, Shigenori Yagi, Keisuke Uchikawa, Takatsugu Kosugi, Takuya Shimomura, Kana Gondo, **Masahito Ohue**: Integrated AI-guided de novo CDR-H3 design and combinatorial phage display for antibody discovery, *Antibody Therapeutics, tbag054, 2026*. doi: 10.1093/abt/tbag054
+  [ [Journal Website](https://doi.org/10.1093/abt/tbag054) ]
+
 ---
 counterpart: "/en/publications/"
 title: "研究成果"
