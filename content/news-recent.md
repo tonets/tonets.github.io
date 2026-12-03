@@ -4,6 +4,15 @@ locale: "ja"
 toc: false
 ---
 
+- 2026/12/1　第5回日本抗体学会学術大会（12月9〜11日、福岡）で、大上が抗体設計に関する依頼講演を行う。
+  - [大上研究室による発表一覧](https://www.li.comp.isct.ac.jp/20261201-1992)
+
+- 2026/10/27　アステラス製薬との共同研究による抗体設計手法「SANDAN」の論文がAntibody Therapeutics誌に掲載された。
+  - [Antibody Therapeutics掲載論文](https://doi.org/10.1093/abt/tbag054)
+
+- 2026/9/29　大上が研究開発代表者を務める「抗原特異的免疫デジタルツインによる生成免疫学の創成」がJST ARiSEの戦略ターゲット2に採択された。
+  - [JSTの採択発表](https://www.jst.go.jp/pr/info/info1875/index.html)・[採択課題一覧](https://www.jst.go.jp/program/arise/project.html)
+
 - 2026/4/3　Science Tokyo Newsに大上研で開発された触媒生成AIであるCatDRXが紹介されました。
   - 未知の触媒をつくりだせ：新たなAI「CatDRX」を開発 | Science Tokyo - 東京科学大学　<https://www.isct.ac.jp/ja/news/zd4g1bt66ojl>
 
