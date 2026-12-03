@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-01",
+    "ja": "第5回日本抗体学会学術大会（12月9〜11日、福岡）で、大上が抗体設計に関する依頼講演を行う。",
+    "en": "Ohue will give an invited talk on computational antibody design at the 5th Annual Meeting of the Japanese Antibody Society, held in Fukuoka on December 9–11.",
+    "url": "https://www.li.comp.isct.ac.jp/20261201-1992"
+  },
+  {
+    "date": "2026-10-27",
+    "ja": "アステラス製薬との共同研究による抗体設計手法「SANDAN」の論文がAntibody Therapeutics誌に掲載された。",
+    "en": "The SANDAN paper on computational antibody design, a collaboration with Astellas Pharma, was published in Antibody Therapeutics.",
+    "url": "https://doi.org/10.1093/abt/tbag054"
+  },
+  {
+    "date": "2026-09-29",
+    "ja": "大上が研究開発代表者を務める「抗原特異的免疫デジタルツインによる生成免疫学の創成」がJST ARiSEの戦略ターゲット2に採択された。",
+    "en": "JST selected Ohue’s project on antigen-specific immune digital twins for Strategic Target 2 of its ARiSE program.",
+    "url": "https://www.jst.go.jp/program/arise/project.html"
+  },
+  {
     "date": "2026-04-03",
     "ja": "触媒生成AI「CatDRX」がScience Tokyo Newsで紹介されました。",
     "en": "Science Tokyo News featured CatDRX, a generative AI system for catalyst design.",
