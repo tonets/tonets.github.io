@@ -70,47 +70,5 @@
     "ja": "東京工業大学准教授に昇任しました。",
     "en": "Ohue was promoted to Associate Professor at Tokyo Institute of Technology.",
     "url": ""
-  },
-  {
-    "date": "2023-09-01",
-    "ja": "CBI学会若手奨励賞を受賞しました。",
-    "en": "Ohue received the CBI Society Young Investigator Award.",
-    "url": "https://cbi-society.org/"
-  },
-  {
-    "date": "2023-07-24",
-    "ja": "PDPTA’23でMathematical Modeling and Problem Solvingワークショップを開催しました。",
-    "en": "The Mathematical Modeling and Problem Solving workshop was held at PDPTA’23.",
-    "url": ""
-  },
-  {
-    "date": "2023-04-01",
-    "ja": "学術変革領域研究(A)「天然物が織り成す化合物潜在空間が拓く生物活性分子デザイン」が開始し、計画班代表として参画しました。",
-    "en": "A Grant-in-Aid for Transformative Research Areas (A) project on natural products and molecular latent space began, with Ohue leading a research group.",
-    "url": "https://latent.chemical.space"
-  },
-  {
-    "date": "2022-09-08",
-    "ja": "IIBMP2022のキャリアパス・ダイバーシティ合同セッションを開催することを告知しました。",
-    "en": "A joint career-path and diversity session at IIBMP2022 was announced.",
-    "url": "https://www.jsbi.org/iibmp2022-static/career_path/index.html"
-  },
-  {
-    "date": "2022-06-25",
-    "ja": "第35回安藤博記念学術奨励賞を受賞しました。",
-    "en": "Ohue received the 35th Hiroshi Ando Memorial Academic Encouragement Award.",
-    "url": "https://www.li.comp.isct.ac.jp/20220627-835"
-  },
-  {
-    "date": "2022-05-15",
-    "ja": "AlphaFoldを用いた溶解性を考慮する結合ペプチド設計のプレプリントを公開しました。",
-    "en": "A preprint on solubility-aware protein-binding peptide design using AlphaFold was posted.",
-    "url": "https://www.biorxiv.org/content/10.1101/2022.05.14.491955"
-  },
-  {
-    "date": "2022-05-04",
-    "ja": "勾配ブースティング決定木とランク学習を用いた化合物スクリーニングのプレプリントを公開しました。",
-    "en": "A preprint on compound virtual screening using gradient boosting decision trees and learning to rank was posted.",
-    "url": "https://arxiv.org/abs/2205.02169"
   }
 ]

@@ -1,5 +1,5 @@
 ---
-title: "ニュース詳細（2022〜2026年）"
+title: "ニュース詳細（2024〜2026年）"
 locale: "ja"
 toc: false
 ---
@@ -39,22 +39,6 @@ toc: false
   - マイクロソフト情報学研究賞-情報処理学会 | <https://www.ipsj.or.jp/award/microsoft-award.html>
 
 - 2024/1/1　あけましておめでとうございます。大上が東京工業大学 准教授に昇任しました。
-
-- 2023/9/1　CBI学会若手奨励賞を受賞しました。CBI学会2023年大会で受賞講演を行います。 <https://cbi-society.org/>
-
-- 2023/7/24　国際会議PDPTA'23でInternational Workshop "Mathematical Modeling and Problem Solving" を開催しました。
-
-- 2023/4/1　科研費 学術変革領域研究(A) 天然物が織り成す化合物潜在空間が拓く生物活性分子デザインがスタートしました。大上は計画班代表として参画します。 <https://latent.chemical.space>
-
-- 2022/9/8　2022年日本バイオインフォマティクス学会年会・第11回生命医薬情報学連合大会(IIBMP2022)でキャリアパス・ダイバーシティ合同セッションを開催します。 <https://www.jsbi.org/iibmp2022-static/career_path/index.html>
-
-- 2022/6/25　第35回安藤博記念学術奨励賞を受賞しました。
-  - 受賞業績：生体内タンパク質を標的とするバイオナノマテリアル予測技術の先駆的研究
-  - <https://www.li.comp.isct.ac.jp/20220627-835>
-- 2022/5/15　プレプリントを投稿しました。
-  - Takatsugu Kosugi, **Masahito Ohue**: Solubility-aware protein binding peptide design using AlphaFold, *bioRxiv*, 2205.02169, 2022. doi:10.1101/2022.05.14.491955 [ [bioRxiv](https://www.biorxiv.org/content/10.1101/2022.05.14.491955) | [GitHub](https://github.com/ohuelab/Solubility_AfDesign) ]
-- 2022/5/4　プレプリントを投稿しました。
-  - Kairi Furui, **Masahito Ohue**: Compound virtual screening by learning-to-rank with gradient boosting decision tree and enrichment-based cumulative gain, *arXiv*, 2205.02169, 2022. doi:10.48550/arXiv.2205.02169 [ [arXiv](https://arxiv.org/abs/2205.02169) ]
 
 [過去のニュース](/news/)
 
