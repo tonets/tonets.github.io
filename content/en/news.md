@@ -6,4 +6,4 @@ toc: true
 shared_page: "news"
 ---
 
-Historical announcements are retained in their original language. The homepage provides matching Japanese and English summaries of recent news.
+Announcements from March 2022 and earlier are in Japanese. For news from 2024 onward, see the [homepage](/en/#news).
