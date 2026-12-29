@@ -36,22 +36,24 @@ home: false
 
 ### 査読付き学術論文誌 <a id="t93bc7d8s"></a>
 
-- Koh Sakano, Kairi Furui, Satoshi Yokoshima, **Masahito Ohue**: CLaM-NP Score: Evaluating Natural-Product-Likeness with Chemical Language Models, *Chemical Biology & Drug Design*, 2026 (in press)
-  [ [GitHub](https://github.com/ohuelab/clamnp) ]
+- Koh Sakano, Kairi Furui, Satoshi Yokoshima, **Masahito Ohue**: CLaM-NP Score: Evaluating Natural-Product-Likeness with Chemical Language Models, *Chemical Biology & Drug Design*, 108(6): e70450, 2026. doi: 10.1111/cbdd.70450
+  [ [Journal Website](https://doi.org/10.1111/cbdd.70450) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/43212655/) | [GitHub](https://github.com/ohuelab/clamnp) ]
 
-- Kairi Furui, **Masahito Ohue**: ProtMutMap: Predicting Protein Binding Free Energy Changes Using Multiple-Mutation Networks, *Journal of Chemical Information and Modeling*, 2026 (in press)
-  [ [ChemRxiv](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009337/v1) | [GitHub](https://github.com/ohuelab/ProtMutMap) ]
+- Kairi Furui, **Masahito Ohue**: ProtMutMap: Predicting Protein Binding Free Energy Changes Using Multiple-Mutation Networks, *Journal of Chemical Information and Modeling*, 2026. doi: 10.1021/acs.jcim.6c03341
+  [ [Journal Website](https://doi.org/10.1021/acs.jcim.6c03341) | [ChemRxiv](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009337/v1) | [GitHub](https://github.com/ohuelab/ProtMutMap) ]
 
-- Ayuki Tokoi, Kairi Furui, Yukio Watanabe, **Masahito Ohue**: Computational Evaluation of de novo Common Light Chain CDR-L3 Designs for HER2/HER3 Bispecific Antibodies, *The Journal of Supercomputing*, 2026 (in press)
+- Ayuki Tokoi, Kairi Furui, Yukio Watanabe, **Masahito Ohue**: Computational Evaluation of de novo Common Light Chain CDR-L3 Designs for HER2/HER3 Bispecific Antibodies, *The Journal of Supercomputing*, 82: 864, 2026. doi: 10.1007/s11227-026-09026-y
+  [ [Journal Website](https://doi.org/10.1007/s11227-026-09026-y) ]
 
-- Koshiro Aoki, **Masahito Ohue**: Binding Structure-Aware Contrastive Learning for Target-Specific Compound Activity Prediction, *The Journal of Supercomputing*, 2026 (in press)
+- Koshiro Aoki, **Masahito Ohue**: Binding Structure-Aware Contrastive Learning for Target-Specific Compound Activity Prediction, *The Journal of Supercomputing*, 2026.
 
-- Takeru Deguchi, Kazuichi Nakamura, **Masahito Ohue**: Predicting MHC Class II Peptide Presentation by Integrating Confidence Metrics from Boltz-2 Protein Complex Predictions, *The Journal of Supercomputing*, 2026 (in press)
+- Takeru Deguchi, Kazuichi Nakamura, **Masahito Ohue**: Predicting MHC Class II Peptide Presentation by Integrating Confidence Metrics from Boltz-2 Protein Complex Predictions, *The Journal of Supercomputing*, 82: 865, 2026. doi: 10.1007/s11227-026-09024-0
+  [ [Journal Website](https://doi.org/10.1007/s11227-026-09024-0) ]
 
 - Yuki Narushima, Joshua Saylor, Shun Saito, Jinyan Zhou, Haruka Kawano, Shehata Anwar, Haruki Oba, Rachel Huezo, Miyu Okano, Haruki Matsuda, Makoto Kawatani, Kaori Honda, Hiroyuki Osada, Yuta Kikuchi, **Masahito Ohue**, Masami Ishibashi, Takayoshi Arai, Makoto Inoue, Midori A. Arai: Targeting Mitochondrial Redox Signaling Promotes Neuroregeneration and Functional Recovery in a Multiple Sclerosis Model, *Advanced Science*, e78560, 2026. doi: 10.1002/advs.78560
   [ [Journal Website](https://doi.org/10.1002/advs.78560) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/42960836/) ]
 
-- Kairi Furui, Shinji Soga, Rika Yamazaki, Shigenori Yagi, Keisuke Uchikawa, Takatsugu Kosugi, Takuya Shimomura, Kana Gondo, **Masahito Ohue**: Integrated AI-guided de novo CDR-H3 design and combinatorial phage display for antibody discovery, *Antibody Therapeutics, tbag054*, 2026. doi: 10.1093/abt/tbag054
+- Kairi Furui, Shinji Soga, Rika Yamazaki, Shigenori Yagi, Keisuke Uchikawa, Takatsugu Kosugi, Takuya Shimomura, Kana Gondo, **Masahito Ohue**: Integrated AI-guided de novo CDR-H3 design and combinatorial phage display for antibody discovery, *Antibody Therapeutics*, tbag054, 2026. doi: 10.1093/abt/tbag054
   [ [Journal Website](https://doi.org/10.1093/abt/tbag054) ]
 
 - Apakorn Kengkanna, **Masahito Ohue**: Catalyst-specialized Chemical Language Model Based on Transformer Variational Autoencoder for Catalyst Design and Discovery, *Advanced Intelligent Discovery*, 2026 (in press). doi: 10.1002/aidi.70161
