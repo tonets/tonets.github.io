@@ -16,6 +16,9 @@ toc: false
 - 2026/10/27　アステラス製薬との共同研究による抗体設計手法「SANDAN」の論文がAntibody Therapeutics誌に掲載されました。
   - [Antibody Therapeutics掲載論文](https://doi.org/10.1093/abt/tbag054)
 
+- 2026/10/7　大上が「モダリティを横断する創薬支援のための計算分子設計技術に関する研究」で、第10回バイオインダストリー奨励賞を受賞しました。
+  - [バイオインダストリー協会による受賞者発表](https://www.jba.or.jp/entry/2026/07/002906/)
+
 - 2026/9/29　大上が研究開発代表者を務める「抗原特異的免疫デジタルツインによる生成免疫学の創成」がJST ARiSEの戦略ターゲット2に採択されました。
   - [JSTの採択発表](https://www.jst.go.jp/pr/info/info1875/index.html)・[採択課題一覧](https://www.jst.go.jp/program/arise/project.html)
 
