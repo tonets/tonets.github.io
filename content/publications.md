@@ -196,7 +196,7 @@ home: false
   ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://www.mdpi.com/1422-0067/22/20/10925) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/34681589/) | [GitHub](https://github.com/ohuelab/QEPPI) ]
 
-- Kazuki Takabatake, Kazuki Izawa, Motohiro Akikawa, Keisuke Yanagisawa, **Masahito Ohue**, Yutaka Akiyama: Improved large-scale homology search by two-step seed search using multiple reduced amino acid alphabets, *Genes*, 12: 1455, 2021. doi:10.3390/genes12091455   
+- Kazuki Takabatake, Kazuki Izawa, Motohiro Akikawa, Keisuke Yanagisawa, **Masahito Ohue**, Yutaka Akiyama: Improved large-scale homology search by two-step seed search using multiple reduced amino acid alphabets, *Genes*, 12(9): 1455, 2021. doi: 10.3390/genes12091455   
   ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.3390/genes12091455) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/34573438/) | [GitHub](https://github.com/akiyamalab/TSSS) ]
 
@@ -617,7 +617,7 @@ home: false
 - 「学振申請書の書き方とコツ DC/PD獲得を目指す若者へ」，**大上雅史**，講談社，2016/4．
   - <https://www.kspub.co.jp/book/detail/1531604.html>
 
-- 「これだけ！生化学」，生化学若い研究者の会著，稲垣賢二監修．秀和システム，2014/12．（分担執筆，第８章）
+- 「これだけ！生化学」，生化学若い研究者の会著，稲垣賢二監修．秀和システム，2014/12．（分担執筆，第８章「核酸の生化学」）
   - <https://www.shuwasystem.co.jp/book/9784798042268.html>
 
 <a id="content_1_6"></a>
