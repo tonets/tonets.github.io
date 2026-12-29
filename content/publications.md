@@ -27,51 +27,66 @@ home: false
 
 #### プレプリント（under review） <a id="o2ca7968"></a>
 
-- Kairi Furui, **Masahito Ohue**: Adapting Boltz-2 with limited experimental activity data improves early enrichment in virtual screening, *arXiv preprint*, 2026. doi: 10.48550/arXiv.2609.24302
+- Kairi Furui, **Masahito Ohue**: Adapting Boltz-2 with limited experimental activity data improves early enrichment in virtual screening, *arXiv preprint*, 2026. doi: 10.48550/arXiv.2609.24302   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [arXiv](https://doi.org/10.48550/arXiv.2609.24302) | [GitHub](https://github.com/ohuelab/BoltzFT) ]
 
-- Midori Arai, Yoshinori Makita, Shun Saito, Shiina Suzuki, Yuki Narushima, Nanoha Izawa, Yuki Tanaka, Kairi Furui, **Masahito Ohue**, Masami Ishibashi: The Indole Rocaglamide Induces S and G2/M Phase Cell Cycle Arrest in Small Cell Lung Cancer Cells Through ASCL1 Translation Inhibition. *SSRN preprint*. <http://dx.doi.org/10.2139/ssrn.4493242>
+- Midori Arai, Yoshinori Makita, Shun Saito, Shiina Suzuki, Yuki Narushima, Nanoha Izawa, Yuki Tanaka, Kairi Furui, **Masahito Ohue**, Masami Ishibashi: The Indole Rocaglamide Induces S and G2/M Phase Cell Cycle Arrest in Small Cell Lung Cancer Cells Through ASCL1 Translation Inhibition. *SSRN preprint*. <http://dx.doi.org/10.2139/ssrn.4493242>   
+  ![OA.png](/assets/open-access-plos.svg)
 
 <a id="content_1_2"></a>
 
 ### 査読付き学術論文誌 <a id="t93bc7d8s"></a>
 
-- Koh Sakano, Kairi Furui, Satoshi Yokoshima, **Masahito Ohue**: CLaM-NP Score: Evaluating Natural-Product-Likeness with Chemical Language Models, *Chemical Biology & Drug Design*, 108(6): e70450, 2026. doi: 10.1111/cbdd.70450
+- Koh Sakano, Kairi Furui, Satoshi Yokoshima, **Masahito Ohue**: CLaM-NP Score: Evaluating Natural-Product-Likeness with Chemical Language Models, *Chemical Biology & Drug Design*, 108(6): e70450, 2026. doi: 10.1111/cbdd.70450   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.1111/cbdd.70450) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/43212655/) | [GitHub](https://github.com/ohuelab/clamnp) ]
 
-- Kairi Furui, **Masahito Ohue**: ProtMutMap: Predicting Protein Binding Free Energy Changes Using Multiple-Mutation Networks, *Journal of Chemical Information and Modeling*, 2026. doi: 10.1021/acs.jcim.6c03341
+- Kairi Furui, **Masahito Ohue**: ProtMutMap: Predicting Protein Binding Free Energy Changes Using Multiple-Mutation Networks, *Journal of Chemical Information and Modeling*, 2026. doi: 10.1021/acs.jcim.6c03341   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.1021/acs.jcim.6c03341) | [ChemRxiv](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009337/v1) | [GitHub](https://github.com/ohuelab/ProtMutMap) ]
 
-- Ayuki Tokoi, Kairi Furui, Yukio Watanabe, **Masahito Ohue**: Computational Evaluation of de novo Common Light Chain CDR-L3 Designs for HER2/HER3 Bispecific Antibodies, *The Journal of Supercomputing*, 82: 864, 2026. doi: 10.1007/s11227-026-09026-y
+- Ayuki Tokoi, Kairi Furui, Yukio Watanabe, **Masahito Ohue**: Computational Evaluation of de novo Common Light Chain CDR-L3 Designs for HER2/HER3 Bispecific Antibodies, *The Journal of Supercomputing*, 82: 864, 2026. doi: 10.1007/s11227-026-09026-y   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.1007/s11227-026-09026-y) ]
 
-- Koshiro Aoki, **Masahito Ohue**: Binding Structure-Aware Contrastive Learning for Target-Specific Compound Activity Prediction, *The Journal of Supercomputing*, 2026.
+- Koshiro Aoki, **Masahito Ohue**: Binding Structure-Aware Contrastive Learning for Target-Specific Compound Activity Prediction, *The Journal of Supercomputing*, 2026.   
+  ![OA.png](/assets/open-access-plos.svg)
 
-- Takeru Deguchi, Kazuichi Nakamura, **Masahito Ohue**: Predicting MHC Class II Peptide Presentation by Integrating Confidence Metrics from Boltz-2 Protein Complex Predictions, *The Journal of Supercomputing*, 82: 865, 2026. doi: 10.1007/s11227-026-09024-0
+- Takeru Deguchi, Kazuichi Nakamura, **Masahito Ohue**: Predicting MHC Class II Peptide Presentation by Integrating Confidence Metrics from Boltz-2 Protein Complex Predictions, *The Journal of Supercomputing*, 82: 865, 2026. doi: 10.1007/s11227-026-09024-0   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.1007/s11227-026-09024-0) ]
 
-- Yuki Narushima, Joshua Saylor, Shun Saito, Jinyan Zhou, Haruka Kawano, Shehata Anwar, Haruki Oba, Rachel Huezo, Miyu Okano, Haruki Matsuda, Makoto Kawatani, Kaori Honda, Hiroyuki Osada, Yuta Kikuchi, **Masahito Ohue**, Masami Ishibashi, Takayoshi Arai, Makoto Inoue, Midori A. Arai: Targeting Mitochondrial Redox Signaling Promotes Neuroregeneration and Functional Recovery in a Multiple Sclerosis Model, *Advanced Science*, e78560, 2026. doi: 10.1002/advs.78560
+- Yuki Narushima, Joshua Saylor, Shun Saito, Jinyan Zhou, Haruka Kawano, Shehata Anwar, Haruki Oba, Rachel Huezo, Miyu Okano, Haruki Matsuda, Makoto Kawatani, Kaori Honda, Hiroyuki Osada, Yuta Kikuchi, **Masahito Ohue**, Masami Ishibashi, Takayoshi Arai, Makoto Inoue, Midori A. Arai: Targeting Mitochondrial Redox Signaling Promotes Neuroregeneration and Functional Recovery in a Multiple Sclerosis Model, *Advanced Science*, e78560, 2026. doi: 10.1002/advs.78560   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.1002/advs.78560) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/42960836/) ]
 
-- Kairi Furui, Shinji Soga, Rika Yamazaki, Shigenori Yagi, Keisuke Uchikawa, Takatsugu Kosugi, Takuya Shimomura, Kana Gondo, **Masahito Ohue**: Integrated AI-guided de novo CDR-H3 design and combinatorial phage display for antibody discovery, *Antibody Therapeutics*, tbag054, 2026. doi: 10.1093/abt/tbag054
+- Kairi Furui, Shinji Soga, Rika Yamazaki, Shigenori Yagi, Keisuke Uchikawa, Takatsugu Kosugi, Takuya Shimomura, Kana Gondo, **Masahito Ohue**: Integrated AI-guided de novo CDR-H3 design and combinatorial phage display for antibody discovery, *Antibody Therapeutics*, tbag054, 2026. doi: 10.1093/abt/tbag054   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.1093/abt/tbag054) ]
 
-- Apakorn Kengkanna, **Masahito Ohue**: Catalyst-specialized Chemical Language Model Based on Transformer Variational Autoencoder for Catalyst Design and Discovery, *Advanced Intelligent Discovery*, 2026 (in press). doi: 10.1002/aidi.70161
+- Apakorn Kengkanna, **Masahito Ohue**: Catalyst-specialized Chemical Language Model Based on Transformer Variational Autoencoder for Catalyst Design and Discovery, *Advanced Intelligent Discovery*, 2026 (in press). doi: 10.1002/aidi.70161   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.1002/aidi.70161) | [ChemRxiv](https://doi.org/10.26434/chemrxiv.15005198/v1) | [GitHub](https://github.com/ohuelab/CatTransVAE) ]
 
-- Kairi Furui, Apakorn Kengkanna, Koh Sakano, **Masahito Ohue**: Molecular absorption and fluorescence property prediction via a multimodal consensus model: Winning solution for the transmittance category of the 2nd EUOS/SLAS Joint Challenge, *SLAS Technology*, 42: 100466, 2026. doi: 10.1016/j.slast.2026.100466
+- Kairi Furui, Apakorn Kengkanna, Koh Sakano, **Masahito Ohue**: Molecular absorption and fluorescence property prediction via a multimodal consensus model: Winning solution for the transmittance category of the 2nd EUOS/SLAS Joint Challenge, *SLAS Technology*, 42: 100466, 2026. doi: 10.1016/j.slast.2026.100466   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.1016/j.slast.2026.100466) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/42753949/) | [GitHub](https://github.com/ohuelab/euos25-solution) ]
 
-- Taichi Okumura, Kotaro Matsumoto, Koji Miyamoto, Takao Nomura, Kairi Furui, Takuya Fujie, **Masahito Ohue**, Youming Liu, Sora Nakamura, Kota Nakanishi, Kazunori Okada, Katsumi Maenaka, Minoru Ueda: A dual-mode molecular glue for precision control of plant hormone co-receptor interactions in rice, *Cell Reports Physical Science*, 7(10): 103549, 2026. doi: 10.1016/j.xcrp.2026.103549
+- Taichi Okumura, Kotaro Matsumoto, Koji Miyamoto, Takao Nomura, Kairi Furui, Takuya Fujie, **Masahito Ohue**, Youming Liu, Sora Nakamura, Kota Nakanishi, Kazunori Okada, Katsumi Maenaka, Minoru Ueda: A dual-mode molecular glue for precision control of plant hormone co-receptor interactions in rice, *Cell Reports Physical Science*, 7(10): 103549, 2026. doi: 10.1016/j.xcrp.2026.103549   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.1016/j.xcrp.2026.103549) | [SSRN preprint](https://dx.doi.org/10.2139/ssrn.7004467) ]
 
-- Kairi Furui, **Masahito Ohue**: PairMap2: a web application for intermediate-molecule insertion in relative binding free energy calculations, *Molecular Informatics*, 45(8): e70046, 2026. doi: 10.1002/minf.70046
+- Kairi Furui, **Masahito Ohue**: PairMap2: a web application for intermediate-molecule insertion in relative binding free energy calculations, *Molecular Informatics*, 45(8): e70046, 2026. doi: 10.1002/minf.70046   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.1002/minf.70046) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/42572236/) | [GitHub](https://github.com/ohuelab/PairMap2) | [Web App](https://pairmap.yumizsui.com/) ]
 
-- Genki Masuda, Yohei Funakoshi, Shunsuke Iizumi, Kimikazu Yakushijin, Goh Ohji, Hironobu Minami, **Masahito Ohue**: LM-QASAS: Reference-free identification of antigen-specific sequences from the BCR repertoire using antibody language models, *Frontiers in Immunology*, 17: 1844788, 2026. doi: 10.3389/fimmu.2026.1844788
+- Genki Masuda, Yohei Funakoshi, Shunsuke Iizumi, Kimikazu Yakushijin, Goh Ohji, Hironobu Minami, **Masahito Ohue**: LM-QASAS: Reference-free identification of antigen-specific sequences from the BCR repertoire using antibody language models, *Frontiers in Immunology*, 17: 1844788, 2026. doi: 10.3389/fimmu.2026.1844788   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.3389/fimmu.2026.1844788) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/42597581/) | [medRxiv](https://doi.org/10.64898/2026.03.31.26349834) | [Press Release](https://www.kobe-u.ac.jp/ja/news/article/20260909-68256/) ]
 
-- Koh Sakano, Kairi Furui, Apakorn Kengkanna, Yuta Kikuchi, **Masahito Ohue**: Chemical Language Models for Natural Product Discovery, *Natural Product Reports*, in press. doi: 10.1039/D6NP00002A
+- Koh Sakano, Kairi Furui, Apakorn Kengkanna, Yuta Kikuchi, **Masahito Ohue**: Chemical Language Models for Natural Product Discovery, *Natural Product Reports*, in press. doi: 10.1039/D6NP00002A   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.1039/D6NP00002A) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/42132782/) ]
 
 - Sho Masunaga, Kairi Furui, Apakorn Kengkanna, **Masahito Ohue**: GraphBioisostere: general bioisostere prediction model with deep graph neural network, *The Journal of Supercomputing*, 82: 132, 2026. doi: 10.1007/s11227-026-08232-y   
@@ -429,9 +444,11 @@ home: false
   [ [IEEE Xplore](https://doi.org/10.1109/CIBCB56990.2023.10264879) | [arXiv](https://arxiv.org/abs/2304.06253) | [Download](https://www.li.c.titech.ac.jp/paper/Kengkanna-CIBCB2023.pdf)\*](<https://www.li.c.titech.ac.jp/paper/Kengkanna-CIBCB2023.pdf>]]\*) | [Presentation Video](https://youtu.be/M9V6q70njT4) ] \* © 2023 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.
 
 - Takafumi Ueki, **Masahito Ohue**: Antibody Complementarity-Determining Region Sequence Design using AlphaFold2 and Binding Affinity Prediction Model, In *Proceedings of The 29th International Conference on Parallel & Distributed Processing Techniques and Applications (PDPTA’23)*, 2133-2139, 2023. doi: 10.1109/CSCE60160.2023.00350   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [IEEE Xplore](https://ieeexplore.ieee.org/document/10487544) | [bioRxiv](https://doi.org/10.1101/2023.06.02.543382) ]
 
 - Kairi Furui, **Masahito Ohue**: Faster Lead Optimization Mapper Algorithm for Large-Scale Relative Free Energy Perturbation, In *Proceedings of The 29th International Conference on Parallel & Distributed Processing Techniques and Applications (PDPTA’23)*. 2126-2132, 2023. doi: 10.1109/CSCE60160.2023.00349   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [IEEE Xplore](https://ieeexplore.ieee.org/document/10487267) | [arXiv](https://arxiv.org/abs/2304.04713) ]
 
 - Kairi Furui, **Masahito Ohue**: Compound virtual screening by learning-to-rank with gradient boosting decision tree and enrichment-based cumulative gain. In *Proceedings of The 19th IEEE International Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB 2022)*, 7 pages, 2022.   
@@ -477,7 +494,8 @@ home: false
   ![OA.png](/assets/open-access-plos.svg)
   [ [Springer](https://doi.org/10.1007/978-3-030-48842-0_2) ]
 
-- Keren Jiang, Di Zhang, Tsubasa Iino, Risa Kimura, Tatsuo Nakajima, Kana Shimizu, **Masahito Ohue**, Yutaka Akiyama: A playful tool for predicting protein-protein docking, In *Proceedings of the 18th International Conference on Mobile and Ubiquitous Multimedia (MUM 2019)*, Article No. 40, 5 pages, 2019.
+- Keren Jiang, Di Zhang, Tsubasa Iino, Risa Kimura, Tatsuo Nakajima, Kana Shimizu, **Masahito Ohue**, Yutaka Akiyama: A playful tool for predicting protein-protein docking, In *Proceedings of the 18th International Conference on Mobile and Ubiquitous Multimedia (MUM 2019)*, Article No. 40, 5 pages, 2019.   
+  ![OA.png](/assets/open-access-plos.svg)
     
   [ [ACM Digital Library](https://doi.org/10.1145/3365610.3368409) ]
 
@@ -538,7 +556,8 @@ home: false
 - **大上雅史**: AlphaFoldを用いた蛋白質構造解析の最前線, *臨床免疫・アレルギー科*, 85(6): 572-577, 2026
   [ [Book Website](https://www.kahyo.com/products/detail/M202606) ]
 
-- 古井海里, **大上雅史**: タンパク質言語モデルの発展と応用, *JSBi Bioinformatics Review*, 7(1): 15-30, 2026. doi: 10.11234/jsbibr.2026.1
+- 古井海里, **大上雅史**: タンパク質言語モデルの発展と応用, *JSBi Bioinformatics Review*, 7(1): 15-30, 2026. doi: 10.11234/jsbibr.2026.1   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.11234/jsbibr.2026.1) ]
 
 - **大上雅史**: 生命を読むAI：言語モデルと創薬, *現代化学* 2026年4月号, 37-38, 東京化学同人, 2026
@@ -554,6 +573,7 @@ home: false
   [ [Book Website](http://hokuryukan-ns.co.jp/cms/books/%e6%9c%88%e5%88%8a%e3%80%8c%e7%b4%b0%e8%83%9e%e3%80%8d2025%e5%b9%b410%e6%9c%88%e5%8f%b7/) ]
 
 - **大上雅史**: タンパク質言語モデルの創薬分野での利用, *SAR News*, 48: 8-12, 2025.   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://sar.pharm.or.jp/sarnews_all/) ]
 
 - **大上雅史**: AIが広げる分子設計の可能性, *Drug Delivery System*, 40(1): 62-70, 2025. doi: 10.2745/dds.40.62
@@ -572,6 +592,7 @@ home: false
   [ [技術情報協会](https://www.gijutu.co.jp/doc/magazine/p_2023_11.htm#tokusyu2) ]
 
 - **大上雅史**, AlphaFoldによるタンパク質立体構造予測（実践編）, 生物工学会誌 2023年8月号, 101(8): 443-446, 2023. doi: 10.34565/seibutsukogaku.101.8_443   
+  ![OA.png](/assets/open-access-plos.svg)
   [ [日本生物工学会](https://www.jstage.jst.go.jp/article/seibutsukogaku/101/8/101_101.8_443/_article/-char/ja/) ]
 
 - **大上雅史**, AIによって変わる生命科学, 現代化学 2023年8月号, 28-30, 東京化学同人, 2023.   
