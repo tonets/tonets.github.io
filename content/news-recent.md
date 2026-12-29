@@ -30,6 +30,9 @@ toc: false
 - 2026/3/31　Science Tokyo NewsでEU-OPENSCREENのコンペティションの結果についての記事が掲載されました。
   - 東京科学大学 大上研究室の学生チームが国際機械学習コンペで世界1位 | Science Tokyo - 東京科学大学 <https://www.isct.ac.jp/ja/news/nfludi0msd3h>
 
+- 2025/2/21　大上が「モダリティを横断する創薬インフォマティクスの開拓」で、2024年度（第12回）「Science Tokyoの星」特別賞【STAR】を受賞しました。
+  - [東京科学大学による受賞者発表と受賞コメント](https://www.isct.ac.jp/ja/news/r5w83ng3ivl3)
+
 - 2024/10/11　2024年ノーベル化学賞の受賞者の発表について、大上のコメントが各社から報道されています。
   - 朝日新聞（オンライン版）2024年10月9日 ｜ ノーベル化学賞もAI関連に　専門家「自然科学の方法論転換を象徴」 <https://digital.asahi.com/articles/ASSB93RNCSB9ULBH00RM.html>
   - 日本経済新聞（オンライン版）2024年10月9日 ｜ 【ノーベル賞】科学の発展、AIが加速　物理学賞・化学賞で連続受賞 <https://www.nikkei.com/article/DGXZQOUC229V10S3A920C2000000/>
