@@ -4,7 +4,13 @@ locale: "ja"
 toc: false
 ---
 
-- 2026/12/1　第5回日本抗体学会学術大会（12月9〜11日、福岡）で、大上が抗体設計に関する依頼講演を行います。
+- 2026/12/18　化学言語モデルを用いて化合物の天然物らしさを評価する「CLaM-NP Score」の論文がChemical Biology & Drug Design誌に掲載されました。
+  - [CLaM-NP Score掲載論文](https://doi.org/10.1111/cbdd.70450)
+
+- 2026/12/16　複数の変異を含むネットワークを用いてタンパク質の結合自由エネルギー変化を予測する「ProtMutMap」の論文がJournal of Chemical Information and Modeling誌に掲載されました。
+  - [ProtMutMap掲載論文](https://doi.org/10.1021/acs.jcim.6c03341)
+
+- 2026/12/1　第5回日本抗体学会学術大会（12月9〜11日、福岡）で、大上が抗体設計に関する依頼講演を行いました。
   - [大上研究室による発表一覧](https://www.li.comp.isct.ac.jp/20261201-1992)
 
 - 2026/10/27　アステラス製薬との共同研究による抗体設計手法「SANDAN」の論文がAntibody Therapeutics誌に掲載されました。
