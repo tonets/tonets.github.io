@@ -422,6 +422,14 @@
     }
   ],
   "news": [
+    {"ja":"2023/9/1　CBI学会若手奨励賞を受賞しました。CBI学会2023年大会で受賞講演を行います。","en":"2023-09-01 · Ohue received the CBI Society Young Investigator Award. Ohue will give an award lecture at the 2023 CBI Annual Meeting."},
+    {"ja":"2023/7/24　国際会議PDPTA'23でInternational Workshop &ldquo;Mathematical Modeling and Problem Solving&rdquo; を開催しました。","en":"2023-07-24 · The Mathematical Modeling and Problem Solving workshop was held at PDPTA’23."},
+    {"ja":"2023/4/1　科研費 学術変革領域研究(A) 天然物が織り成す化合物潜在空間が拓く生物活性分子デザインがスタートしました。大上は計画班代表として参画します。","en":"2023-04-01 · A Grant-in-Aid for Transformative Research Areas (A) project on natural products and molecular latent space began, with Ohue leading a research group."},
+    {"ja":"2022/9/8　2022年日本バイオインフォマティクス学会年会・第11回生命医薬情報学連合大会(IIBMP2022)でキャリアパス・ダイバーシティ合同セッションを開催します。","en":"2022-09-08 · A joint career-path and diversity session at IIBMP2022 was announced."},
+    {"ja":"2022/6/25　第35回安藤博記念学術奨励賞を受賞しました。","en":"2022-06-25 · Ohue received the 35th Hiroshi Ando Memorial Academic Encouragement Award."},
+    {"ja":"2022/5/15　プレプリントを投稿しました。","en":"2022-05-15 · A preprint on solubility-aware protein-binding peptide design using AlphaFold was posted."},
+    {"ja":"2022/5/4　プレプリントを投稿しました。","en":"2022-05-04 · A preprint on compound virtual screening using gradient boosting decision trees and learning to rank was posted."},
+    {"ja":"受賞業績：生体内タンパク質を標的とするバイオナノマテリアル予測技術の先駆的研究","en":"Awarded for pioneering research on predicting bionanomaterials that target proteins in the body."},
     {
       "ja": "2006年",
       "en": "2006"
