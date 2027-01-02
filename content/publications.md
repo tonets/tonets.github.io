@@ -11,11 +11,11 @@ home: false
 <a id="content_1_0"></a><a id="oc86e27f"></a>
 
 - ![scholar_logo_64dp.png](/assets/55f8b4747ffa.png)
-  [Google Scholar Citations](http://scholar.google.com/citations?user=nOv78xUAAAAJ&hl=en)
+  [Google Scholar Citations](https://scholar.google.com/citations?user=nOv78xUAAAAJ&hl=en)
 
 - ![ORCID.png](/assets/f6956cfe4d41.png) ORCID [0000-0002-0120-1643](https://orcid.org/0000-0002-0120-1643)
 
-- ![rmap.png](/assets/bc1798d4bbdd.png) [Researchmap](http://researchmap.jp/ohuem/)
+- ![rmap.png](/assets/bc1798d4bbdd.png) [Researchmap](https://researchmap.jp/ohuem/)
 
 - ![ci-home-researcher-ja.png](/assets/c7da0527876a.png) KAKEN [50743209](https://nrid.nii.ac.jp/ja/nrid/1000050743209/)
 
@@ -31,7 +31,7 @@ home: false
   ![OA.png](/assets/open-access-plos.svg)
   [ [arXiv](https://doi.org/10.48550/arXiv.2609.24302) | [GitHub](https://github.com/ohuelab/BoltzFT) ]
 
-- Midori Arai, Yoshinori Makita, Shun Saito, Shiina Suzuki, Yuki Narushima, Nanoha Izawa, Yuki Tanaka, Kairi Furui, **Masahito Ohue**, Masami Ishibashi: The Indole Rocaglamide Induces S and G2/M Phase Cell Cycle Arrest in Small Cell Lung Cancer Cells Through ASCL1 Translation Inhibition. *SSRN preprint*. <http://dx.doi.org/10.2139/ssrn.4493242>   
+- Midori Arai, Yoshinori Makita, Shun Saito, Shiina Suzuki, Yuki Narushima, Nanoha Izawa, Yuki Tanaka, Kairi Furui, **Masahito Ohue**, Masami Ishibashi: The Indole Rocaglamide Induces S and G2/M Phase Cell Cycle Arrest in Small Cell Lung Cancer Cells Through ASCL1 Translation Inhibition. *SSRN preprint*. <https://doi.org/10.2139/ssrn.4493242>\
   ![OA.png](/assets/open-access-plos.svg)
 
 <a id="content_1_2"></a>
@@ -44,7 +44,7 @@ home: false
 
 - Kairi Furui, **Masahito Ohue**: ProtMutMap: Predicting Protein Binding Free Energy Changes Using Multiple-Mutation Networks, *Journal of Chemical Information and Modeling*, 2026. doi: 10.1021/acs.jcim.6c03341   
   ![OA.png](/assets/open-access-plos.svg)
-  [ [Journal Website](https://doi.org/10.1021/acs.jcim.6c03341) | [ChemRxiv](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009337/v1) | [GitHub](https://github.com/ohuelab/ProtMutMap) ]
+  [ [Journal Website](https://doi.org/10.1021/acs.jcim.6c03341) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/43197024/) | [ChemRxiv](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15009337/v1) | [GitHub](https://github.com/ohuelab/ProtMutMap) ]
 
 - Ayuki Tokoi, Kairi Furui, Yukio Watanabe, **Masahito Ohue**: Computational Evaluation of de novo Common Light Chain CDR-L3 Designs for HER2/HER3 Bispecific Antibodies, *The Journal of Supercomputing*, 82: 864, 2026. doi: 10.1007/s11227-026-09026-y   
   ![OA.png](/assets/open-access-plos.svg)
@@ -85,7 +85,7 @@ home: false
   ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.3389/fimmu.2026.1844788) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/42597581/) | [medRxiv](https://doi.org/10.64898/2026.03.31.26349834) | [Press Release](https://www.kobe-u.ac.jp/ja/news/article/20260909-68256/) ]
 
-- Koh Sakano, Kairi Furui, Apakorn Kengkanna, Yuta Kikuchi, **Masahito Ohue**: Chemical Language Models for Natural Product Discovery, *Natural Product Reports*, in press. doi: 10.1039/D6NP00002A   
+- Koh Sakano, Kairi Furui, Apakorn Kengkanna, Yuta Kikuchi, **Masahito Ohue**: Chemical Language Models for Natural Product Discovery, *Natural Product Reports*, published online 12 May 2026. doi: 10.1039/D6NP00002A\
   ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.1039/D6NP00002A) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/42132782/) ]
 
@@ -127,7 +127,7 @@ home: false
 
 - Wenxing Hu, **Masahito Ohue**: SpatialPPIv2: Enhancing protein–protein interaction prediction through graph neural networks with protein language models, *Computational and Structural Biotechnology Journal*, 27: 508-518, 2025. doi: 10.1016/j.csbj.2025.01.022   
   ![OA.png](/assets/open-access-plos.svg)
-  [ [Journal Website](https://doi.org/10.1016/j.csbj.2025.01.022) | [GitHub](https://github.com/ohuelab/SpatialPPIv2) ]
+  [ [Journal Website](https://doi.org/10.1016/j.csbj.2025.01.022) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/41255828/) | [GitHub](https://github.com/ohuelab/SpatialPPIv2) ]
 
 - Kairi Furui, Takafumi Shimizu, Yutaka Akiyama, Suguru Roy Kimura, Yoh Terada, **Masahito Ohue**: PairMap: An Intermediate Insertion Approach for Improving the Accuracy of Relative Free Energy Perturbation Calculations for Distant Compound Transformations, *Journal of Chemical Information and Modeling*, 65(2): 705-721, 2025. doi: 10.1021/acs.jcim.4c01634   
   ![OA.png](/assets/open-access-plos.svg)
@@ -140,9 +140,6 @@ home: false
 - Koh Sakano, Kairi Furui, **Masahito Ohue**: NPGPT: natural product-like compound generation with GPT-based chemical language models, *The Journal of Supercomputing*, 81: 352, 2025. doi: 10.1007/s11227-024-06860-w   
   ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.1007/s11227-024-06860-w) | [arXiv](https://doi.org/10.48550/arXiv.2411.12886) | [GitHub](https://github.com/ohuelab/npgpt) ]
-
-- Hamid R. Arabnia, Masami Takata, Leonidas Deligiannidis, Pablo Rivas, **Masahito Ohue**, Nobuaki Yasuo, Ed: Parallel and Distributed Processing Techniques, *Communications in Computer and Information Science*, 2256, 2025. doi: 10.1007/978-3-031-85638-9   
-  [ [Book Website](https://doi.org/10.1007/978-3-031-85638-9) ]
 
 - Apakorn Kengkanna, **Masahito Ohue**: Enhancing property and activity prediction and interpretation using multiple molecular graph representations with MMGX, *Communications Chemistry*, 7: 74, 2024. doi: 10.1038/s42004-024-01155-w   
   ![OA.png](/assets/open-access-plos.svg)
@@ -180,7 +177,7 @@ home: false
   ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://www.mdpi.com/1420-3049/28/15/5652/htm) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/37570623/) | [GitHub](https://github.com/ohuelab/iPPI-REINVENT) | [Preprints.org](https://doi.org/10.20944/preprints202305.0704.v1) ]
 
-- Jessica Andreani, Brian Jiménez-García, **Masahito Ohue**: Web Tools for Modeling and Analysis of Biomolecular Interactions Volume II, *Frontiers in Molecular Biosciences*, 10: 1190855, 2023. doi: 10.3389/fmolb.2023.1190855
+- Jessica Andreani, Brian Jiménez-García, **Masahito Ohue**: Editorial: Web Tools for Modeling and Analysis of Biomolecular Interactions Volume II, *Frontiers in Molecular Biosciences*, 10: 1190855, 2023. doi: 10.3389/fmolb.2023.1190855
   ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://www.frontiersin.org/articles/10.3389/fmolb.2023.1190855/full) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/37363399/) ]
 
@@ -199,7 +196,7 @@ home: false
   ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.3390/biomedicines10071626) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/35884931/) | [bioRxiv](https://www.biorxiv.org/content/10.1101/2022.05.14.491955) | [GitHub](https://github.com/ohuelab/Solubility_AfDesign) ]
 
-- Jessica Andreani, **Masahito Ohue**, Brian Jiménez-García: Web Tools for Modeling and Analysis of Biomolecular Interactions, *Frontiers in Molecular Biosciences*, 9:875859, 2022. doi: 10.3389/fmolb.2022.875859
+- Jessica Andreani, **Masahito Ohue**, Brian Jiménez-García: Editorial: Web Tools for Modeling and Analysis of Biomolecular Interactions, *Frontiers in Molecular Biosciences*, 9:875859, 2022. doi: 10.3389/fmolb.2022.875859
   ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://www.frontiersin.org/articles/10.3389/fmolb.2022.875859/full) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/35480880/) ]
 
@@ -225,7 +222,7 @@ home: false
   ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://doi.org/10.3390/ijms22105298) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/34069916/) ]
 
-- Sho Ito, Akinobu Senoo, Satoru Nagatoishi, **Masahito Ohue**, Masaki Yamamoto, Kouhei Tsumoto, Naoki Wakui: Structural basis for binding mechanism of human serum albumin complexed with cyclic peptide dalbavancin. *Journal of Medicinal Chemistry*, 63(22): 14045–14053, 2020. doi:10.1021/acs.jmedchem.0c01578 (*bioRxiv*, 2020.09.09.287375, 2020. doi:10.1101/2020.09.09.287375)
+- Sho Ito, Akinobu Senoo, Satoru Nagatoishi, **Masahito Ohue**, Masaki Yamamoto, Kouhei Tsumoto, Naoki Wakui: Structural basis for the binding mechanism of human serum albumin complexed with cyclic peptide dalbavancin. *Journal of Medicinal Chemistry*, 63(22): 14045–14053, 2020. doi:10.1021/acs.jmedchem.0c01578 (*bioRxiv*, 2020.09.09.287375, 2020. doi:10.1101/2020.09.09.287375)
     
   ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://pubs.acs.org/doi/10.1021/acs.jmedchem.0c01578) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/33183011/) | [bioRxiv](https://doi.org/10.1101/2020.09.09.287375) ]
@@ -238,61 +235,61 @@ home: false
 - Kento Aoyama, Masanori Kakuta, Yuri Matsuzaki, Takashi Ishida, **Masahito Ohue**, Yutaka Akiyama: Development of computational pipeline software for genome/exome analysis on the K computer, *Supercomputing Frontiers and Innovations*, 7(1):37-54, 2020. doi:10.14529/jsfi200102
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [Journal Website](http://doi.org/10.14529/jsfi200102) ]
+  [ [Journal Website](https://doi.org/10.14529/jsfi200102) ]
 
 - Shumpei Matsuno, **Masahito Ohue**, Yutaka Akiyama: Multidomain protein structure prediction using information about residues interacting on multimeric protein interfaces, *Biophysics and Physicobiology*, 17: 2-13, 2020. doi:10.2142/biophysico.BSJ-2019050
     
   ![OA.png](/assets/open-access-plos.svg)
   [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/32509489/) | [Journal Website](https://doi.org/10.2142/biophysico.BSJ-2019050) ]
 
-- Shuntaro Chiba, **Masahito Ohue**, Anastasiia Gryniukova, Petro Borysko, Sergey Zozulya, Nobuaki Yasuo, Ryunosuke Yoshino, Kazuyoshi Ikeda, Woong-Hee Shin, Daisuke Kihara, Mitsuo Iwadate, Hideaki Umeyama, Takaaki Ichikawa, Reiji Teramoto, Kun-Yi Hsin, Vipul Gupta, Hiroaki Kitano, Mika Sakamoto, Akiko Higuchi, Nobuaki Miura, Kei Yura, Masahiro Mochizuki, Chandrasekaran Ramakrishnan, A. Mary Thangakani, D. Velmurugan, M. Michael Gromiha, Itsuo Nakane, Nanako Uchida, Hayase Hakariya, Modong Tan, Hironori Nakamura, Shogo D. Suzuki, Tomoki Ito, Masahiro Kawatani, Kentaroh Kudoh, Sakurako Takashina, Kazuki Yamamoto, Yoshitaka Moriwaki, Keita Oda, Daisuke Kobayashi, Tatsuya Okuno, Shintaro Minami, George Chikenji, Philip Prathipati, Chioko Nagao, Attayeb Mohsen, Mari Ito, Kenji Mizuguchi, Teruki Honma, Takashi Ishida, Takatsugu Hirokawa, Yutaka Akiyama, Masakazu Sekijima: A prospective compound screening contest identified broader inhibitors for Sirtuin 1, *Scientific Reports*, 9: 19585, 2019. doi:10.1038/s41598-019-55069-y
+- Shuntaro Chiba, **Masahito Ohue**, Anastasiia Gryniukova, Petro Borysko, Sergey Zozulya, Nobuaki Yasuo, Ryunosuke Yoshino, Kazuyoshi Ikeda, Woong-Hee Shin, Daisuke Kihara, Mitsuo Iwadate, Hideaki Umeyama, Takaaki Ichikawa, Reiji Teramoto, Kun-Yi Hsin, Vipul Gupta, Hiroaki Kitano, Mika Sakamoto, Akiko Higuchi, Nobuaki Miura, Kei Yura, Masahiro Mochizuki, Chandrasekaran Ramakrishnan, A. Mary Thangakani, D. Velmurugan, M. Michael Gromiha, Itsuo Nakane, Nanako Uchida, Hayase Hakariya, Modong Tan, Hironori K. Nakamura, Shogo D. Suzuki, Tomoki Ito, Masahiro Kawatani, Kentaroh Kudoh, Sakurako Takashina, Kazuki Z. Yamamoto, Yoshitaka Moriwaki, Keita Oda, Daisuke Kobayashi, Tatsuya Okuno, Shintaro Minami, George Chikenji, Philip Prathipati, Chioko Nagao, Attayeb Mohsen, Mari Ito, Kenji Mizuguchi, Teruki Honma, Takashi Ishida, Takatsugu Hirokawa, Yutaka Akiyama, Masakazu Sekijima: A prospective compound screening contest identified broader inhibitors for Sirtuin 1, *Scientific Reports*, 9: 19585, 2019. doi:10.1038/s41598-019-55069-y
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/31863054) | [Journal Website](https://doi.org/10.1038/s41598-019-55069-y) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/31863054/) | [Journal Website](https://doi.org/10.1038/s41598-019-55069-y) ]
 
 - **Masahito Ohue**, Shogo D. Suzuki, Yutaka Akiyama: Learning-to-rank technique based on ignoring meaningless ranking orders between compounds, *Journal of Molecular Graphics and Modelling*, 92:192-200, 2019. doi: 10.1016/j.jmgm.2019.07.009
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/31377536) | [Journal Website](https://doi.org/10.1016/j.jmgm.2019.07.009) | [github](https://github.com/akiyamalab/SPDRank) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/31377536/) | [Journal Website](https://doi.org/10.1016/j.jmgm.2019.07.009) | [github](https://github.com/akiyamalab/SPDRank) ]
 
-- Tomohiro Ban, **Masahito Ohue**, Yutaka Akiyama: NRLMFβ: Beta-distribution-rescored Neighborhood Regularized Logistic Matrix Factorization for Improving Performance of Drug–Target Interaction Prediction, *Biochemistry and Biophysics Reports*, 18:100615, 2019. doi: 10.1016/j.bbrep.2019.01.008
+- Tomohiro Ban, **Masahito Ohue**, Yutaka Akiyama: NRLMFβ: Beta-distribution-rescored Neighborhood Regularized Logistic Matrix Factorization for Improving the Performance of Drug–Target Interaction Prediction, *Biochemistry and Biophysics Reports*, 18:100615, 2019. doi: 10.1016/j.bbrep.2019.01.008
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/30793050) | [Journal Website](https://doi.org/10.1016/j.bbrep.2019.01.008) | [GitHub](https://github.com/akiyamalab/NRLMFb) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/30793050/) | [Journal Website](https://doi.org/10.1016/j.bbrep.2019.01.008) | [GitHub](https://github.com/akiyamalab/NRLMFb) ]
 
 - Masahiro Mochizuki, Shogo D. Suzuki, Keisuke Yanagisawa, **Masahito Ohue**, Yutaka Akiyama: QEX: Target-specific druglikeness filter enhances ligand-based virtual screening, *Molecular Diversity*, 23(1): 11–18, 2019. doi: 10.1007/s11030-018-9842-3
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/29971617) | [Journal Website](https://doi.org/10.1007/s11030-018-9842-3) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/29971617/) | [Journal Website](https://doi.org/10.1007/s11030-018-9842-3) ]
 
-- Koki Yamamoto, Yasushi Yoshikawa, **Masahito Ohue**, Shinsuke Inuki, Hiroaki Ohno, Shinya Oishi: Synthesis of Triazolo- and Oxadiazolo-piperazines by Gold(I)-Catalyzed Domino Cyclization: Application to the Design of a MAP Kinase Inhibitor, *Organic Letters*, 21(2): 373-377, 2019. doi: 10.1021/acs.orglett.8b03500
+- Koki Yamamoto, Yasushi Yoshikawa, **Masahito Ohue**, Shinsuke Inuki, Hiroaki Ohno, Shinya Oishi: Synthesis of Triazolo- and Oxadiazolopiperazines by Gold(I)-Catalyzed Domino Cyclization: Application to the Design of a Mitogen Activated Protein (MAP) Kinase Inhibitor, *Organic Letters*, 21(2): 373-377, 2019. doi: 10.1021/acs.orglett.8b03500
     
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/30596417) | [Journal Website](https://doi.org/10.1021/acs.orglett.8b03500) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/30596417/) | [Journal Website](https://doi.org/10.1021/acs.orglett.8b03500) ]
 
 - Takashi Tajimi, Naoki Wakui, Keisuke Yanagisawa, Yasushi Yoshikawa, **Masahito Ohue**, Yutaka Akiyama: Computational prediction of plasma protein binding of cyclic peptides from small molecule experimental data using sparse modeling techniques, *BMC Bioinformatics*, 19(Suppl 19): 527, 2018. doi: 10.1186/s12859-018-2529-z
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/30598072) | [Journal Website](https://doi.org/10.1186/s12859-018-2529-z) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/30598072/) | [Journal Website](https://doi.org/10.1186/s12859-018-2529-z) ]
 
 - Daisuke Kami, Tomoya Kitani, Akihiro Nakamura, Naoki Wakui, Rena Mizutani, **Masahito Ohue**, Fuyuki Kametani, Nobuyoshi Akimitsu, Satoshi Gojo: The DEAD-box RNA-binding protein DDX6 regulates parental RNA decay for cellular reprogramming to pluripotency, *PLoS ONE*, 13(10): e0203708, 2018. doi: 10.1371/journal.pone.0203708
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/30273347) | [Journal Website](https://doi.org/10.1371/journal.pone.0203708) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/30273347/) | [Journal Website](https://doi.org/10.1371/journal.pone.0203708) ]
 
 - Keisuke Yanagisawa, Shunta Komine, Rikuto Kubota, **Masahito Ohue**, Yutaka Akiyama: Optimization of memory use of fragment extension-based protein-ligand docking with an original fast minimum cost flow algorithm, *Computational Biology and Chemistry*, **74**: 399-406, 2018. doi: 10.1016/j.compbiolchem.2018.03.013 (In Proc. APBC2018)
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/29628156) | [Journal Website](https://doi.org/10.1016/j.compbiolchem.2018.03.013) | [slide](https://www.dropbox.com/s/c3bktwvfzh6qkpl/APBC2018_yanagisawa.pdf?dl=1) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/29628156/) | [Journal Website](https://doi.org/10.1016/j.compbiolchem.2018.03.013) | [slide](https://www.dropbox.com/s/c3bktwvfzh6qkpl/APBC2018_yanagisawa.pdf?dl=1) ]
 
 - Takanori Hayashi, Yuri Matsuzaki, Keisuke Yanagisawa, **Masahito Ohue**\*, Yutaka Akiyama\*: MEGADOCK-Web: an integrated database of high-throughput structure-based protein-protein interaction predictions, *BMC Bioinformatics*, **19**(Suppl 4): 62, 2018. doi: 10.1186/s12859-018-2073-x (In Proc. APBC2018)
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/29745830) | [Journal Website](https://doi.org/10.1186/s12859-018-2073-x) | [slide](https://www.dropbox.com/s/r4dzfi3s78j3t6g/MEGADOCK-Web-slide.pdf?dl=1) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/29745830/) | [Journal Website](https://doi.org/10.1186/s12859-018-2073-x) | [slide](https://www.dropbox.com/s/r4dzfi3s78j3t6g/MEGADOCK-Web-slide.pdf?dl=1) ]
 
 - Tomohiro Ban, **Masahito Ohue**, Yutaka Akiyama: Multiple grid arrangement improves ligand docking with unknown binding sites: Application to the inverse docking problem, *Computational Biology and Chemistry*, **73**: 139-146, 2018. doi: 10.1016/j.compbiolchem.2018.02.008
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/29482137) | [Journal Website](https://doi.org/10.1016/j.compbiolchem.2018.02.008) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/29482137/) | [Journal Website](https://doi.org/10.1016/j.compbiolchem.2018.02.008) ]
 
 - Shogo D. Suzuki, **Masahito Ohue**, Yutaka Akiyama: PKRank: A novel learning-to-rank method for ligand-based virtual screening using pairwise kernel and RankSVM, *Artificial Life and Robotics*, **23**(2): 205-212, 2018. doi: 10.1007/s10015-017-0416-8
     
@@ -302,94 +299,94 @@ home: false
 - Naoki Wakui, Ryunosuke Yoshino, Nobuaki Yasuo, **Masahito Ohue**, Masakazu Sekijima: Exploring the selectivity of inhibitor complexes with Bcl-2 and Bcl-XL: a molecular dynamics simulation approach, *Journal of Molecular Graphics and Modelling*, **79**: 166-174, 2018. doi: 10.1016/j.jmgm.2017.11.011
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/29197725) | [Journal Website](https://doi.org/10.1016/j.jmgm.2017.11.011) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/29197725/) | [Journal Website](https://doi.org/10.1016/j.jmgm.2017.11.011) ]
 
 - Keisuke Yanagisawa, Shunta Komine, Shogo D. Suzuki, **Masahito Ohue**, Takashi Ishida, Yutaka Akiyama: Spresso: An ultrafast compound pre-screening method based on compound decomposition, *Bioinformatics*, **33**(23): 3836-3843, 2017. doi: 10.1093/bioinformatics/btx178
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/28369284) | [Journal Website](https://doi.org/10.1093/bioinformatics/btx178) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/28369284/) | [Journal Website](https://doi.org/10.1093/bioinformatics/btx178) ]
 
 - Yuri Matsuzaki, Nobuyuki Uchikoga, **Masahito Ohue**, Yutaka Akiyama: Rigid-docking approaches to explore protein-protein interaction space, *Advances in Biochemical Engineering/Biotechnology (Network Biology)*, **160**: 33-55, 2017. doi: 10.1007/10_2016_41
     
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/27830312) | [Journal Website](http://link.springer.com/chapter/10.1007/10_2016_41) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/27830312/) | [Journal Website](http://link.springer.com/chapter/10.1007/10_2016_41) ]
 
 - Shuji Suzuki, Takashi Ishida, **Masahito Ohue**, Masanori Kakuta, Yutaka Akiyama: GHOSTX: A Fast Sequence Homology Search Tool for Functional Annotation of Metagenomic Data, *Methods in Molecular Biology*, the volume on Protein Function Prediction, **1611**: 15-25, 2017. doi: 10.1007/978-1-4939-7015-5_2
     
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/28451968) | [Journal Website](https://link.springer.com/protocol/10.1007/978-1-4939-7015-5_2) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/28451968/) | [Journal Website](https://link.springer.com/protocol/10.1007/978-1-4939-7015-5_2) ]
 
 - Nobuyuki Uchikoga, Yuri Matsuzaki, **Masahito Ohue**, Yutaka Akiyama: Specificity of broad protein interaction surfaces for proteins with multiple binding partners, *Biophysics and Physicobiology*, **13**: 105-115, 2016. doi: 10.2142/biophysico.13.0_105
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/27924264) | [Journal Website](https://www.jstage.jst.go.jp/article/biophysico/13/0/13_105/_article) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/27924264/) | [Journal Website](https://www.jstage.jst.go.jp/article/biophysico/13/0/13_105/_article) ]
 
 - Takehiro Shimoda, Shuji Suzuki, **Masahito Ohue**, Takashi Ishida, Yutaka Akiyama:
   Protein-Protein Docking on Hardware Accelerators: Comparison of GPU and MIC Architectures,
   *BMC Systems Biology*, **9**(Suppl 1): S6, 2015. doi: 10.1186/1752-0509-9-S1-S6 (In Proc. APBC2015)
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/25707855) | [Journal Website](http://www.biomedcentral.com/1752-0509/9/S1/S6) | [slide](/) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/25707855/) | [Journal Website](https://doi.org/10.1186/1752-0509-9-S1-S6) | [Slide](https://www.bi.cs.titech.ac.jp/~ohue/slide/apbc2015.pdf) ]
 
 - **Masahito Ohue**†, Takehiro Shimoda†, Shuji Suzuki, Yuri Matsuzaki, Takashi Ishida, Yutaka Akiyama: MEGADOCK 4.0: an ultra-high-performance protein-protein docking software for heterogeneous supercomputers, *Bioinformatics*, **30**(22): 3281-3283, 2014. doi: 10.1093/bioinformatics/btu532
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/25100686) | [Journal Website](http://dx.doi.org/10.1093/bioinformatics/btu532) | [GitHub](https://github.com/akiyamalab/megadock) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/25100686/) | [Journal Website](https://doi.org/10.1093/bioinformatics/btu532) | [GitHub](https://github.com/akiyamalab/megadock) ]
 
 - **Masahito Ohue**†, Yuri Matsuzaki†, Nobuyuki Uchikoga, Takashi Ishida, Yutaka Akiyama: MEGADOCK: An all-to-all protein-protein interaction prediction system using tertiary structure data, *Protein and Peptide Letters*, **21**(8): 766-778, 2014. doi: 10.2174/09298665113209990050
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/23855673) | [Journal Website](http://eurekaselect.com/112757) | [GitHub](https://github.com/akiyamalab/megadock) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/23855673/) | [Journal Website](https://doi.org/10.2174/09298665113209990050) | [GitHub](https://github.com/akiyamalab/megadock) ]
 
 - Yuri Matsuzaki†, **Masahito Ohue**†, Nobuyuki Uchikoga, Yutaka Akiyama: Protein-protein interaction network prediction by using rigid-body docking tools: application to bacterial chemotaxis, *Protein and Peptide Letters*, **21**(8): 790-798, 2014. doi: 10.2174/09298665113209990066
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/23855669) | [Journal Website](http://eurekaselect.com/112775) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/23855669/) | [Journal Website](http://eurekaselect.com/112775) ]
 
 - **Masahito Ohue**, Yuri Matsuzaki, Takehiro Shimoda, Takashi Ishida, Yutaka Akiyama: Highly Precise Protein-Protein Interaction Prediction Based on Consensus Between Template-Based and *de Novo* Docking Methods, *BMC Proceedings*, **7**(Suppl 7): S6, 2013. doi: 10.1186/1753-6561-7-S7-S6
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/24564962) | [Journal Website](http://www.biomedcentral.com/1753-6561/7/S7/S6) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/24564962/) | [Journal Website](http://www.biomedcentral.com/1753-6561/7/S7/S6) ]
 
 - Yuri Matsuzaki, Nobuyuki Uchikoga, **Masahito Ohue**, Takehiro Shimoda, Toshiyuki Sato, Takashi Ishida, Yutaka Akiyama: MEGADOCK 3.0: A high-performance protein-protein interaction prediction software using hybrid parallel computing for petascale supercomputing environments, *Source Code for Biology and Medicine*, **8**(1): 18, 2013. doi: 10.1186/1751-0473-8-18
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/24004986) | [Journal Website](http://www.scfbm.org/content/8/1/18/) | [GitHub](https://github.com/akiyamalab/megadock) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/24004986/) | [Journal Website](https://doi.org/10.1186/1751-0473-8-18) | [GitHub](https://github.com/akiyamalab/megadock) ]
 
 - 中嶋悠介, **大上雅史**, 越野亮: 配列情報に基づくタンパク質間相互作用予測の構造情報付加による高精度化, *FIT2013 第12回情報科学技術フォーラム講演論文集*, 第2分冊(RG-001): 63-68, 2013.
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [Download](/) ] \* 本論文は一般社団法人 電子情報通信学会および一般社団法人 情報処理学会の著作権規程に基いて公開しているものです．
+  [ [Download](https://www.bi.cs.titech.ac.jp/~ohue/paper/fit2013nakashima.pdf) ] \* 本論文は一般社団法人 電子情報通信学会および一般社団法人 情報処理学会の著作権規程に基いて公開しているものです．
 
 - Nobuyuki Uchikoga, Yuri Matsuzaki, **Masahito Ohue**, Takatsugu Hirokawa, Yutaka Akiyama: Re-docking scheme for generating near-native protein complexes by assembling residue interaction fingerprints, *PLoS ONE*, **8**(7): e69365, 2013. doi: 10.1371/journal.pone.0069365
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/23874954) | [Journal Website](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0069365) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/23874954/) | [Journal Website](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0069365) ]
 
 - Sarel J. Fleishman, Timothy A. Whitehead, Eva-Maria Strauch, Jacob E. Corn, Sanbo Qin, Huan-Xiang Zhou, Julie C. Mitchell,
   Omar N. A. Demerdash, Mayuko Takeda-Shitaka, Genki Terashi, Iain H. Moal, Xiaofan Li, Paul A. Bates, Martin Zacharias,
   Hahnbeom Park, Jun-su Ko, Hasup Lee, Chaok Seok, Thomas Bourquard, Julie Bernauer, Anne Poupon,
-  Jerome Aze, Seren Soner, Şefik Kerem Ovalı, Pemra Ozbek, Nir Ben Tal, Turkan Haliloglu, Howook Hwang, Thom Vreven,
-  Brian G. Pierce, Zhiping Weng, Laura Perez-Cano, Carles Pons, Juan Fernandez-Recio, Fan Jiang, Feng Yang, Xinqi Gong,
+  Jérôme Azé, Seren Soner, Şefik Kerem Ovalı, Pemra Ozbek, Nir Ben Tal, Türkan Haliloglu, Howook Hwang, Thom Vreven,
+  Brian G. Pierce, Zhiping Weng, Laura Pérez-Cano, Carles Pons, Juan Fernández-Recio, Fan Jiang, Feng Yang, Xinqi Gong,
   Libin Cao, Xianjin Xu, Bin Liu, Panwen Wang, Chunhua Li, Cunxin Wang, Charles H. Robert, Mainak Guharoy,
   Shiyong Liu, Yangyu Huang, Lin Li, Dachuan Guo, Ying Chen, Yi Xiao, Nir London, Zohar Itzhaki,
-  Ora Schueler-Furman, Yuval Inbar, Vladimir Patapov, Mati Cohen, Gideon Schreiber, Yuko Tsuchiya, Eiji Kanamori,
+  Ora Schueler-Furman, Yuval Inbar, Vladimir Potapov, Mati Cohen, Gideon Schreiber, Yuko Tsuchiya, Eiji Kanamori,
   Daron M. Standley, Haruki Nakamura, Kengo Kinoshita, Camden M. Driggers, Robert G. Hall, Jessica L. Morgan,
   Victor L. Hsu, Jian Zhan, Yuedong Yang, Yaoqi Zhou, Panagiotis L. Kastritis, Alexandre M. J. J. Bonvin, Weiyi Zhang,
   Carlos J. Camacho, Krishna P. Kilambi, Aroop Sircar, Jeffrey J. Gray, **Masahito Ohue**, Nobuyuki Uchikoga,
   Yuri Matsuzaki, Takashi Ishida, Yutaka Akiyama, Raed Khashan, Stephen Bush, Denis Fouches,
-  Alexander Tropsha, Juan Esquivel-Rodriguez, Daisuke Kihara,
+  Alexander Tropsha, Juan Esquivel-Rodríguez, Daisuke Kihara,
   P. Benjamin Stranges, Ron Jacak, Brian Kuhlman, Sheng-You Huang, Xiaoqin Zou, Shoshana J. Wodak,
   Joel Janin and David Baker: Community-Wide Assessment of Protein-Interface Modeling Suggests Improvements to Design Methodology,
   *Journal of Molecular Biology*, **414**(2): 289-302, 2011. doi: 10.1016/j.jmb.2011.09.031
     
-  [ [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/22001016) | [Journal Website](http://www.sciencedirect.com/science/article/pii/S0022283611010552) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/22001016/) | [Journal Website](http://www.sciencedirect.com/science/article/pii/S0022283611010552) ]
 
 - **Masahito Ohue**, Yuri Matsuzaki, Yutaka Akiyama: Docking-calculation-based Method for Predicting Protein-RNA Interactions,
   *Genome Informatics*, **25**(1): 25-39, 2011. doi: 10.11234/gi.25.25
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/22230937) | [Journal Website](https://www.jstage.jst.go.jp/article/gi/25/1/25_1_25/_article) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/22230937/) | [Journal Website](https://www.jstage.jst.go.jp/article/gi/25/1/25_1_25/_article) ]
 
-- **大上雅史**, 松崎由理, 松��裕介, 佐藤智之, 秋山泰: MEGADOCK：立体構造情報からの網羅的タンパク質間相互作用予測とそのシステム生物学への応用, *情報処理学会論文誌 数理モデル化と応用*, **3**(3): 91-106, 2010.
+- **大上雅史**, 松崎由理, 松﨑裕介, 佐藤智之, 秋山泰: MEGADOCK：立体構造情報からの網羅的タンパク質間相互作用予測とそのシステム生物学への応用, *情報処理学会論文誌 数理モデル化と応用*, **3**(3): 91-106, 2010.
     
   ![OA.png](/assets/open-access-plos.svg)
   [ [Journal Website](https://ipsj.ixsq.nii.ac.jp/ej/?action=pages_view_main&active_action=repository_view_main_item_detail&item_id=70731&item_no=1&page_id=13&block_id=8) ]
@@ -441,7 +438,7 @@ home: false
 
 - Apakorn Kengkanna, **Masahito Ohue**: Enhancing Model Learning and Interpretation Using Multiple Molecular Graph Representations for Compound Property and Activity Prediction, In *Proceedings of The 20th IEEE International Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB 2023)*, 8 pages, 2023. doi: 10.1109/CIBCB56990.2023.10264879   
   ![OA.png](/assets/open-access-plos.svg)
-  [ [IEEE Xplore](https://doi.org/10.1109/CIBCB56990.2023.10264879) | [arXiv](https://arxiv.org/abs/2304.06253) | [Download](https://www.li.c.titech.ac.jp/paper/Kengkanna-CIBCB2023.pdf)\*](<https://www.li.c.titech.ac.jp/paper/Kengkanna-CIBCB2023.pdf>]]\*) | [Presentation Video](https://youtu.be/M9V6q70njT4) ] \* © 2023 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.
+  [ [IEEE Xplore](https://doi.org/10.1109/CIBCB56990.2023.10264879) | [arXiv](https://arxiv.org/abs/2304.06253) | [Download](https://www.li.c.titech.ac.jp/paper/Kengkanna-CIBCB2023.pdf)\* | [Presentation Video](https://youtu.be/M9V6q70njT4) ] \* © 2023 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.
 
 - Takafumi Ueki, **Masahito Ohue**: Antibody Complementarity-Determining Region Sequence Design using AlphaFold2 and Binding Affinity Prediction Model, In *Proceedings of The 29th International Conference on Parallel & Distributed Processing Techniques and Applications (PDPTA’23)*, 2133-2139, 2023. doi: 10.1109/CSCE60160.2023.00350   
   ![OA.png](/assets/open-access-plos.svg)
@@ -501,20 +498,20 @@ home: false
 
 - **Masahito Ohue**, Marina Yamasawa, Kazuki Izawa, Yutaka Akiyama: Parallelized pipeline for whole genome shotgun metagenomics with GHOSTZ-GPU and MEGAN, In *Proceedings of the 19th annual IEEE International Conference on Bioinformatics and Bioengineering (IEEE BIBE 2019)*, 152-156, 2019. doi: 10.1109/BIBE.2019.00035   
   ![OA.png](/assets/open-access-plos.svg)
-  [ [Download](/)\* | [IEEE Xplore](https://doi.org/10.1109/BIBE.2019.00035) | [Slide](https://www.slideshare.net/tonets/parallelized-pipeline-for-whole-genome-shotgun-metagenomics-with-ghostzgpu-and-megan/tonets/parallelized-pipeline-for-whole-genome-shotgun-metagenomics-with-ghostzgpu-and-megan) ]
+  [ [Download](https://www.bi.cs.titech.ac.jp/~ohue/paper/BIBE2019-Ohue.pdf)\* | [IEEE Xplore](https://doi.org/10.1109/BIBE.2019.00035) | [Slide](https://www.slideshare.net/slideshow/parallelized-pipeline-for-whole-genome-shotgun-metagenomics-with-ghostzgpu-and-megan/188121028) ]
   　\*2019 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.
 
 - **Masahito Ohue**, Ryota Ii, Keisuke Yanagisawa, Yutaka Akiyama: Molecular activity prediction using graph convolutional deep neural network considering distance on a molecular graph, In *Proceedings of the 2019 International Conference on Parallel and Distributed Processing Techniques & Applications (PDPTA'19)*, 122-128, Las Vegas, NV, USA, July 29, 2019.   
   ![OA.png](/assets/open-access-plos.svg)
-  [ [Paper](https://csce.ucmss.com/cr/books/2019/LFS/CSREA2019/PDP3528.pdf) | [arXiv](http://arxiv.org/abs/1907.01103) | [Slide](https://www.slideshare.net/tonets/pdpta19ohue/) ]
+  [ [Paper](https://csce.ucmss.com/cr/books/2019/LFS/CSREA2019/PDP3528.pdf) | [arXiv](https://arxiv.org/abs/1907.01103) | [Slide](https://www.slideshare.net/tonets/pdpta19ohue/) ]
 
 - Kento Aoyama, Yuki Yamamoto, **Masahito Ohue**, Yutaka Akiyama: Performance evaluation of MEGADOCK protein-protein interaction prediction system implemented with distributed containers on a cloud computing environment, In *Proceedings of the 2019 International Conference on Parallel and Distributed Processing Techniques & Applications (PDPTA'19)*, 175-181, Las Vegas, NV, USA, July 29, 2019.   
   ![OA.png](/assets/open-access-plos.svg)
-  [ [Paper](https://csce.ucmss.com/cr/books/2019/LFS/CSREA2019/PDP3540.pdf) | Slide ]
+  [ [Paper](https://csce.ucmss.com/cr/books/2019/LFS/CSREA2019/PDP3540.pdf) ]
 
 - Tomohiro Ban, **Masahito Ohue**, Yutaka Akiyama: Efficient Hyperparameter Optimization by Using Bayesian Optimization for Drug-Target Interaction Prediction, In *Proceedings of the 7th IEEE International Conference on Computational Advances in Bio and Medical Sciences (ICCABS 2017)*, 8 pages, Orlando, FL, USA, October 19-21, 2017. doi: 10.1109/ICCABS.2017.8114299   
   ![OA.png](/assets/open-access-plos.svg)
-  [ [Download](/)\* | [IEEE Xplore](https://doi.org/10.1109/ICCABS.2017.8114299) | Slide | [GitHub](https://github.com/akiyamalab/BO-DTI/) ]
+  [ [Download](https://www.bi.cs.titech.ac.jp/~ohue/paper/Ban-IEEE-ICCABS2017.pdf)\* | [IEEE Xplore](https://doi.org/10.1109/ICCABS.2017.8114299) | [GitHub](https://github.com/akiyamalab/BO-DTI/) ]
   　\*2017 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.
 
 - **Masahito Ohue**, Takuro Yamazaki, Tomohiro Ban, Yutaka Akiyama: Link Mining for Kernel-based Compound-Protein Interaction Predictions Using a Chemogenomics Approach, In *Proceedings of the Thirteenth International Conference On Intelligent Computing (ICIC2017)* (Lecture Notes in Computer Science), **10362**, 549-558, Liverpool,UK August 7-10, 2017. doi: 10.1007/978-3-319-63312-1_48
@@ -523,25 +520,25 @@ home: false
   [ [Springer](https://link.springer.com/chapter/10.1007/978-3-319-63312-1_48) | [arXiv](https://arxiv.org/abs/1705.01667) | [Slide](https://www.slideshare.net/tonets/icic2017) ]
 
 - Shogo D. Suzuki, **Masahito Ohue**, Yutaka Akiyama: Learning-to-rank based compound virtual screening by using pairwise kernel with multiple heterogeneous experimental data, In *Proceedings of 22nd International Symposium on Artificial Life and Robotics (AROB 22nd 2017)*, 114-119, 2017.   
-  [ Paper | [Slide](/) ]
+  [ [Slide](https://www.bi.cs.titech.ac.jp/~ohue/slide/arob2017.pdf) ]
 
 - Keisuke Yanagisawa, Shunta Komine, Shogo D. Suzuki, **Masahito Ohue**, Takashi Ishida, Yutaka Akiyama: ESPRESSO: An ultrafast compound pre-screening method based on compound decomposition, In *Proceedings of The 27th International Conference on Genome Informatics (GIW 2016)*, 2016.  
-  [ Paper | [Slide](http://www.bi.cs.titech.ac.jp/spresso/attachment/spresso_introduction.pdf) ]
+  [ [Slide](http://www.bi.cs.titech.ac.jp/spresso/attachment/spresso_introduction.pdf) ]
 
 - Takehiro Shimoda, Takashi Ishida, Shuji Suzuki, **Masahito Ohue**, Yutaka Akiyama: MEGADOCK-GPU: Acceleration of Protein-Protein Docking Calculation on GPUs, In *Proceedings of the ACM Conference on Bioinformatics, Computational Biology and Biomedicine 2013 (ACM-BCB 2013)*, *2nd International Workshop on Parallel and Cloud-based Bioinformatics and Biomedicine (ParBio2013)*, 884-890, 2013. doi: 10.1145/2506583.2506693
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [Download](/)\* | [ACM Digital Library](http://dl.acm.org/citation.cfm?id=2506693) | [Slide](/) ]
-  　\*ACM, 2013. This is the author's version of the work. It is posted here by permission of ACM for your personal use. Not for redistribution. The definitive version was published in BCB'13,
+  [ [Download](https://www.dropbox.com/s/og8yaxobpc6ii10/11%20MEGADOCK-GPU.pdf?dl=1)\* | [ACM Digital Library](https://doi.org/10.1145/2506583.2506693) | [Slide](https://www.bi.cs.titech.ac.jp/~ohue/slide/acmbcb2013.pdf) ]
+  　\*ACM, 2013. This is the author's version of the work. It is posted here by permission of ACM for your personal use. Not for redistribution. The definitive version was published in BCB'13.
 
 - **Masahito Ohue**, Yuri Matsuzaki, Takehiro Shimoda, Takashi Ishida, Yutaka Akiyama: Highly Precise Protein-Protein Interaction Prediction Based on Consensus Between Template-Based and *de Novo* Docking Methods, In *Proceedings of Great Lakes Bioinformatics Conference 2013 (GLBIO2013)*, 100-109, 2013.
     
   ![OA.png](/assets/open-access-plos.svg)
-  [ [Downloadr](/) | [slide](/) ]
+  [ [Download](https://www.bi.cs.titech.ac.jp/~ohue/paper/glbio2013.pdf) | [Slide](https://www.bi.cs.titech.ac.jp/~ohue/slide/glbio2013.pdf) ]
 
 - **Masahito Ohue**, Yuri Matsuzaki, Takashi Ishida, Yutaka Akiyama: Improvement of the Protein-Protein Docking Prediction by Introducing a Simple Hydrophobic Interaction Model: an Application to Interaction Pathway Analysis, In *Proceedings of The 7th IAPR International Conference on Pattern Recognition in Bioinformatics (PRIB2012), Lecture Notes in Bioinformatics*, **7632**:178-187, Springer Heidelberg, 2012. doi: 10.1007/978-3-642-34123-6_16  
   ![OA.png](/assets/open-access-plos.svg)
-  [ [Springer](http://link.springer.com/chapter/10.1007%2F978-3-642-34123-6_16) | [slide](/) | [Streaming(e-Bio)](http://dna02.bio.kyutech.ac.jp/e-bio/lectures/detail/123) ]
+  [ [Springer](https://doi.org/10.1007/978-3-642-34123-6_16) | [Slide](https://www.bi.cs.titech.ac.jp/~ohue/slide/prib2012.pdf) | [Streaming(e-Bio)](http://dna02.bio.kyutech.ac.jp/e-bio/lectures/detail/123) ]
 
 <a id="content_1_4"></a>
 
@@ -629,10 +626,13 @@ home: false
 - Hamid R. Arabnia, Leonidas Deligiannidis, Masami Takata, Miho Chiyonobu, **Masahito Ohue**, Nobuaki Yasuo, Pablo Rivas, Javier Orduz (eds.): Distributed Computing, HPC, Cloud Computing, Quantum Technologies, Embedded Systems, Modeling, and Simulation, *Communications in Computer and Information Science*, 2932, 2026. doi: 10.1007/978-3-032-22193-3
   [ [Book Website](https://doi.org/10.1007/978-3-032-22193-3) ]
 
+- Hamid R. Arabnia, Masami Takata, Leonidas Deligiannidis, Pablo Rivas, **Masahito Ohue**, Nobuaki Yasuo (eds.): Parallel and Distributed Processing Techniques, *Communications in Computer and Information Science*, 2256, 2025. doi: 10.1007/978-3-031-85638-9
+  [ [Book Website](https://doi.org/10.1007/978-3-031-85638-9) ]
+
 - 「学振申請書の書き方とコツ 改訂第２版 DC/PD獲得を目指す若者へ」，**大上雅史**，講談社，2021/3．
   - <https://www.kspub.co.jp/book/detail/5231074.html>
 
-- 「これだけ！生化学 第２版」，生化学若い研究者の会著，稲垣賢二監修．秀和システム，2021/2．（分担執筆，第８章）
+- 「これだけ！生化学 第２版」，生化学若い研究者の会著，稲垣賢二監修．秀和システム，2021/2．（分担執筆，第８章「核酸の生化学」）
   - <https://www.shuwasystem.co.jp/book/9784798064109.html>
 
 - 「学振申請書の書き方とコツ DC/PD獲得を目指す若者へ」，**大上雅史**，講談社，2016/4．
@@ -644,6 +644,40 @@ home: false
 <a id="content_1_6"></a>
 
 ### 招待講演 <a id="t87770ab"></a>
+
+- <strong>大上雅史</strong>, 情報科学による抗体デザイン ― エピトープ指向設計から多目的最適化・免疫デジタルツインへ, [第5回日本抗体学会学術大会 C-29](https://www.li.comp.isct.ac.jp/wp-content/uploads/2026/12/antibody2026_ohuelab.html), 2026/12/11, 依頼講演
+
+- <strong>大上雅史</strong>, モダリティを横断する創薬支援のための計算分子設計技術に関する研究, [BioJapan 2026 第10回バイオインダストリー奨励賞](https://www.li.comp.isct.ac.jp/20260715-1880), 2026/10/7, 受賞記念講演
+
+- <strong>大上雅史</strong>, AIとシミュレーションを活用した分子設計の最前線, [第2回データサイエンスと生命医科学研究のフロンティアシンポジウム](https://rik-yosh.github.io/frontier-dlr/Second.html), 2026/3/16, 招待講演
+
+- <strong>大上雅史</strong>, AIが加速する創薬分子設計, [公立小松大学 Salon de K](https://strdb.s.isct.ac.jp/html/100001741_ja.html), 2026/3, 招待講演
+
+- <strong>大上雅史</strong>, AlphaFoldは創薬の役に立つのか？～マルチモダリティ創薬への挑戦, [MOLSIS 創薬DXセミナー 2026](https://www.molsis.co.jp/event/seminar_dddx2026/), 2026/2/18, 招待講演
+
+- <strong>大上雅史</strong>, AlphaFoldは創薬の役に立つのか？, [大阪大学 先導的学際研究機構 創薬サイエンス部門シンポジウム](https://www.irdd.osaka-u.ac.jp/symposium_r7/), 2026/1/30, 招待講演
+
+- <strong>大上雅史</strong>, AIとシミュレーションが拓く様々なモダリティの分子設計, [The 33rd PharmaScience Forum](https://strdb.s.isct.ac.jp/html/100001741_ja.html), 2026/1, 招待講演
+
+- <strong>大上雅史</strong>, AIとシミュレーションが駆動する創薬分子設計, [第7回アドバンス・シミュレーション・セミナー](https://www.advancesoft.jp/seminar/38082/), 2025/11/7, 招待講演
+
+- <strong>Masahito Ohue</strong>, Applications of AlphaFold Protein Structure Prediction: From Protein-Protein Interaction Prediction to Multimodality Drug Discovery, [Asia Hub for e-Drug Discovery Symposium 2025 (AHeDD 2025), Hangzhou, China](https://www.li.comp.isct.ac.jp/20250927-1650), 2025/9/24, Invited talk
+
+- <strong>大上雅史</strong>, AlphaFoldがもたらす計算創薬の変革, [第53回構造活性相関シンポジウム KS04](https://www.phar.kindai.ac.jp/qsar2025/program.html), 2025/9/5, 特別講演
+
+- <strong>大上雅史</strong>, AIがもたらす計算創薬の変革, [JCRファーマ株式会社創立50周年記念式典](https://strdb.s.isct.ac.jp/html/100001741_ja.html), 2025/9, 招待講演
+
+- <strong>大上雅史</strong>, AIとシミュレーションが駆動する創薬分子設計, [第6回TAC-MI最先端研究セミナー「物質と情報で切り拓くサステナブルな未来」](https://www.tac-mi.titech.ac.jp/activity/research-seminar06/), 2025/8/5, 招待講演
+
+- <strong>大上雅史</strong>, AlphaFoldに代表されるAIと分子シミュレーションの技術, [第23回次世代モダリティ研究会](https://novel-modality.jp/?page_id=2), 2025/6/4, 招待講演
+
+- <strong>大上雅史</strong>, AIが拓く創薬研究の最先端, [神戸薬科大学 第51回卒後研修講座](https://www.kobepharma-u.ac.jp/extension/information/CPD51.pdf), 2025/5/31, 招待講演
+
+- <strong>大上雅史</strong>, AIが加速する創薬分子設計, [ロボット・AI・ビッグデータ創薬シンポジウム](https://ncu-soyaku-kiban.jp/c-report/c-seminar/1259), 2025/5/10, 招待講演
+
+- <strong>大上雅史</strong>, AlphaFold ～タンパク質の立体構造予測がもたらす未来の創薬・医療～, [国際高等研究所 第49回けいはんな「エジソンの会」](https://www.iias.or.jp/communication/edison/%E3%80%8C%E3%82%A8%E3%82%B8%E3%82%BD%E3%83%B3%E3%81%AE%E4%BC%9A%E3%80%8D%E7%AC%AC49%E5%9B%9E%E4%BC%9A%E5%90%88), 2025/4/25, 招待講演
+
+- <strong>大上雅史</strong>, AIとシミュレーションが駆動する分子設計, [物性研究所スパコン共同利用・CCMS合同研究会「機械学習と計算物性科学の未来」](https://ccms.issp.u-tokyo.ac.jp/event/7121), 2025/4/4, 招待講演 [講演動画](https://www.youtube.com/watch?v=K1p1EsLR-dE)
 
 - **大上雅史**, AIとシミュレーション計算が駆動する分子設計, 情報処理学会第79回バイオ情報学研究会 2023年度マイクロソフト情報学研究賞受賞記念講演, 2024/9/6, 招待講演
 
@@ -661,7 +695,7 @@ home: false
 
 - **Masahito Ohue**: "Supercomputing-based exhaustive protein-protein interaction prediction with MEGADOCK", *The 5th IITM-Tokyo Tech Joint Symposium-Current trends in bioinformatics: Big data analysis, machine learning and drug design*, Chennai, India, Mar 6, 2020.
 
-- **Masahito Ohue**: "High Performance Computing Drug Discovery - Toward Targeting Protein-Protein Interactions", *Advances in Neuroinformatics 2018 (AINI2018)*, Riken Wako Campus, Wako, Japan, Dec 11-12, 2018. [doi: 10.14931/aini2018.osii.3](http://doi.org/10.14931/aini2018.osii.3)
+- **Masahito Ohue**: "High Performance Computing Drug Discovery - Toward Targeting Protein-Protein Interactions", *Advances in Neuroinformatics 2018 (AINI2018)*, Riken Wako Campus, Wako, Japan, Dec 11-12, 2018. [doi: 10.14931/aini2018.osii.3](https://doi.org/10.14931/aini2018.osii.3)
 
 - **Masahito Ohue**: "Prediction of Protein-Protein Interactions with MEGADOCK: Parallelization, Application, and Open Database", *Asia Hub e-Drug Discovery Symposium (AHeDD2018)*, Korean Institute of Science and Technology Gangneung, Gangneung, Republic of Korea, Sep 26-29, 2018.
 
@@ -669,8 +703,8 @@ home: false
 
 - **大上雅史**, "出会い系タンパク質を探す旅", 情報処理学会第80回全国大会, IPSJ-ONE (4), 早稲田大学西早稲田キャンパス, 3/15, 2018.
 
-- **Masahito Ohue**: "Prediction of Protein-Protein Interactions with MEGADOCK: Parallelization, Application, and Open Database", '''4th IIT Madras-Tokyo Tech Joint Symposium on Frontiers
-  in Bioinformatics: Large Scale Data Analysis, Resources and Drug Design''', Indian Institute of Technology Madras, Chennai India, Nov 10-11, 2017.
+- **Masahito Ohue**: "Prediction of Protein-Protein Interactions with MEGADOCK: Parallelization, Application, and Open Database", *4th IIT Madras-Tokyo Tech Joint Symposium on Frontiers
+  in Bioinformatics: Large Scale Data Analysis, Resources and Drug Design*, Indian Institute of Technology Madras, Chennai India, Nov 10-11, 2017.
 
 - **大上雅史**: "計算で明らかにするタンパク質の出会いとネットワーク"，FIT2016 第15回情報科学技術フォーラム，富山大学五福キャンパス，9/9 2016．
 
@@ -865,21 +899,21 @@ home: false
 
 - 石沢涼太, **大上雅史**: "複合体構造予測とフラグメントリンキングによるPROTAC設計手法の開発", 情報処理学会研究報告, 2024-BIO-77(32):1-7, 3/8 2024. [ [IPSJ Digital Library](http://id.nii.ac.jp/1001/00232667/) ]
 
-- 古井海里, **大上雅史**: "大規模自由エネルギー摂動法計算のための摂動マップ構築アルゴリズムの高速化", 情報処理学会研究報告, 2024-BIO-74(39):1-7, 7/1 2023. [ [IPSJ Digital Library](http://id.nii.ac.jp/1001/00226585/) ]
+- 古井海里, **大上雅史**: "大規模自由エネルギー摂動法計算のための摂動マップ構築アルゴリズムの高速化", 情報処理学会研究報告, 2023-BIO-74(39):1-7, 7/1 2023. [ [IPSJ Digital Library](http://id.nii.ac.jp/1001/00226585/) ]
 
-- 内河慶輔, 古井海里, **大上雅史**: "バーチャルスクリーニングに適したAlphaFold2タンパク質立体構造モデルの選択", 情報処理学会研究報告, 2024-BIO-74(40):1-7, 7/1 2023. [ [IPSJ Digital Library](http://id.nii.ac.jp/1001/00226586/) ]
+- 内河慶輔, 古井海里, **大上雅史**: "バーチャルスクリーニングに適したAlphaFold2タンパク質立体構造モデルの選択", 情報処理学会研究報告, 2023-BIO-74(40):1-7, 7/1 2023. [ [IPSJ Digital Library](http://id.nii.ac.jp/1001/00226586/) ]
 
-- 冨樫慧乃辰, 小杉孝嗣, **大上雅史**: "Cyclic offsetを導入したAlphaFold multimerによる環状ペプチド複合体構造予測", 情報処理学会研究報告, 2024-BIO-74(41):1-7, 7/1 2023.
+- 冨樫慧乃辰, 小杉孝嗣, **大上雅史**: "Cyclic offsetを導入したAlphaFold multimerによる環状ペプチド複合体構造予測", 情報処理学会研究報告, 2023-BIO-74(41):1-6, 7/1 2023. [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/records/226696) ]
 
-- 石沢涼太, **大上雅史**: "フラグメントリンキング法に基づくタンパク質分解誘導キメラ分子のリンカー設計", 情報処理学会研究報告, 2024-BIO-74(42):1-7, 7/1 2023.
+- 石沢涼太, **大上雅史**: "フラグメントリンキング法に基づくタンパク質分解誘導キメラ分子のリンカー設計", 情報処理学会研究報告, 2023-BIO-74(42):1-7, 7/1 2023. [ [研究発表会プログラム](https://www.ipsj.or.jp/kenkyukai/event/mps143bio74.html) ]
 
-- 李佳男, 柳澤渓甫, 杉田昌岳, 藤江拓哉, **大上雅史**, 秋山泰: "CycPeptMPDB：包括的な環状ペプチド膜透過率データベースの開発", 情報処理学会研究報告, 2024-BIO-74(38):1-7, 7/1 2023.
+- 李佳男, 柳澤渓甫, 杉田昌岳, 藤江拓哉, **大上雅史**, 秋山泰: "CycPeptMPDB：包括的な環状ペプチド膜透過率データベースの開発", 情報処理学会研究報告, 2023-BIO-74(38):1-8, 7/1 2023. [ [CiNii Research](https://cir.nii.ac.jp/crid/2120870839754022400) ]
 
 - 杉田駿也, **大上雅史**: "親和性閾値を考慮した適用領域による薬剤標的親和性予測", 情報処理学会研究報告, 2023-BIO-73(16):1-6, 3/9 2023. [ [IPSJ Digital Library](http://id.nii.ac.jp/1001/00225130/) ]
 
 - 古井海里, **大上雅史**: "2種類の言語モデルを用いたタンパク質-化合物相互作用予測手法の開発", 情報処理学会研究報告, 2023-BIO-73(19):1-3, 3/9 2023. [ [IPSJ Digital Library](http://id.nii.ac.jp/1001/00225133/) ]
 
-- 植木孝史, **大上雅史**: "AlphaFold2を用いた抗体配列設計の評価", 情報処理学会研究報告, 2023-BIO-73(21):1-4, 3/9 2023. [ [IPSJ Digital Library](http://id.nii.ac.jp/1001/0022513/) ]
+- 植木孝史, **大上雅史**: "AlphaFold2を用いた抗体配列設計の評価", 情報処理学会研究報告, 2023-BIO-73(21):1-4, 3/9 2023. [ [研究発表会プログラム](https://www.ipsj.or.jp/kenkyukai/event/mps142bio73.html) ]
 
 - Apakorn Kengkanna, **Masahito Ohue**: "Enhancing Ligand Property and Activity Prediction and Interpretation Using Multiple Molecular Graph Representations", IPSJ Technical Report, 2023-BIO-73(35):1-4, 3/10 2023. [ [IPSJ Digital Library](http://id.nii.ac.jp/1001/00225149/) ]
 
@@ -959,7 +993,7 @@ home: false
 - 山澤まりな, 伊澤和輝, **大上雅史**, 石田貴士, 石原和幸, 秋山泰: "高速相同性解析ツールGHOSTXを用いた口腔内メタゲノム解析", 情報処理学会研究報告, 2017-BIO-50(42), 1-6, 6/25 2017.
 
 - **大上雅史**，山本悠生，秋山泰: "Microsoft Azure上でのタンパク質間相互作用予測システムの並列計算と性能評価", 情報処理学会研究報告, 2017-BIO-49(4), 1-3, 3/23 2017．
-  [ [Slide](/) ]
+  [ [Slide](https://www.bi.cs.titech.ac.jp/~ohue/slide/sigbio49.pdf) ]
 
 - 柳澤渓甫，**大上雅史**，石田貴士, 秋山泰: "標的タンパク質の立体構造を用いたリガンド候補化合物の上限サイズの推定による化合物フィルタリング", 情報処理学会研究報告, 2017-BIO-49(6), 1-8, 3/23 2017．
 
@@ -971,18 +1005,18 @@ home: false
 
 - 鈴木翔吾，**大上雅史**，秋山泰: "活性値情報のグループ化とランク学習による化合物スクリーニング"，情報処理学会研究報告, 2016-BIO-46(26), 7/5 2016.
 
-- 藤井智也，角田将典，**大上雅史**，石田貴士，石原和幸，秋山泰: "GPUを用いたメタゲノム配列相同性解析ツールのMPI並列化と応用"，情報処理学会研究報告，2016-BIO-45(2): 1-4, Mar 2016．
+- 藤井智也，角田将典，**大上雅史**，石田貴士，石原和幸，秋山泰: "GPUを用いたメタゲノム配列相同性解析ツールのMPI並列化と応用"，情報処理学会研究報告，2016-BIO-45(3): 1-4, Mar 2016．
 
 - 長澤一輝，松崎由理，**大上雅史**，秋山泰: "タンパク質間相互作用予測結果データベース及び表示系の構築"，情報処理学会研究報告, 2016-BIO-45(2): 1-4, Mar 2016．
 
 - 山崎卓朗，**大上雅史**，秋山泰: "タンパク質-化合物相互作用ネットワークのリンクマイニング"，情報処理学会研究報告, 2016-BIO-45(9): 1-7, Mar 2016．
 
-- 和久井直樹，**大上雅史**，千葉峻太朗，石田貴士，岩��博史，秋山泰: "既知の活性／非活性化合物のドッキング解析によるバーチャルスクリーニングに適したタンパク質立体構造モデルの選択"，情報処理学会研究報告，2015-BIO-44(60): 1-4, Jun 2015.
+- 和久井直樹，**大上雅史**，千葉峻太朗，石田貴士，岩﨑博史，秋山泰: "既知の活性／非活性化合物のドッキング解析によるバーチャルスクリーニングに適したタンパク質立体構造モデルの選択"，情報処理学会研究報告，2015-BIO-42(60): 1-4, Jun 2015. [ [PDF](https://ipsj.ixsq.nii.ac.jp/record/142529/files/IPSJ-BIO15042060.pdf) ]
 
 - 鈴木翔吾，柳澤渓甫，**大上雅史**，石田貴士，秋山泰: "SVMとDeep Learningに基づくヒトc-Yesキナーゼ阻害化合物の予測"，情報処理学会研究報告，2015-BIO-42(36): 1-7，Jun 2015.
 
 - **大上雅史**，下田雄大，松崎由理，石田貴士，秋山泰: "大規模GPUクラスタによるタンパク質ドッキング計算システム"，情報処理学会研究報告，2014-BIO-38(32): 1-4，Jun 2014．
-  [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=pages_view_main&active_action=repository_view_main_item_detail&item_id=101800&item_no=1&page_id=13&block_id=8) | [Slide](/) ]
+  [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=pages_view_main&active_action=repository_view_main_item_detail&item_id=101800&item_no=1&page_id=13&block_id=8) | [Slide](https://www.bi.cs.titech.ac.jp/~ohue/slide/sigbio38.pdf) ]
 
 - **大上雅史**，松崎由理，石田貴士，秋山泰: "MEGADOCKを用いたタンパク質間相互作用予測のヒトアポトーシスパスウェイ解析への応用"，情報処理学会研究報告，2012-BIO-32(13): 1-8，Nov 2012．
   [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=repository_uri&item_id=87206) | [Slide](https://dl.dropbox.com/u/342898/slide/sigbio32.pdf) ]
@@ -991,33 +1025,45 @@ home: false
   [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=repository_uri&item_id=87207) ]
 
 - **大上雅史**，石田貴士，秋山泰: "簡易疎水性相互作用モデルによるタンパク質間ドッキング予測の高精度化"，情報処理学会研究報告，2012-BIO-29(21): 1-3，Jun 2012．
-  [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=repository_uri&item_id=82659) | [Slide](/) ]
+  [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=repository_uri&item_id=82659) | [Slide](https://www.bi.cs.titech.ac.jp/~ohue/slide/sigbio29.pdf) ]
 
 - **大上雅史**，松崎由理，内古閑伸之，石田貴士，秋山泰: "ドッキング計算に基づく網羅的タンパク質-RNA間相互作用予測"，情報処理学会研究報告，2011-BIO-25(30): 1-8，Jun 2011．
-  [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=repository_uri&item_id=74593) | [Slide](/) ]
+  [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=repository_uri&item_id=74593) | [Slide](https://www.bi.cs.titech.ac.jp/~ohue/slide/sigbio25.pdf) ]
 
 - 山本航平，**大上雅史**，内古閑伸之，松崎由理，石田貴士，秋山泰: "タンパク質間相互作用予測における可視化手法の開発および予測精度の改善"，情報処理学会研究報告，2011-BIO-25(31): 1-7，Jun 2011．
   [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=repository_uri&item_id=74594) ]
 
-- **大上雅史**, 松崎由理, 松��裕介, 佐藤智之, 秋山泰: "MEGADOCK：立体構造情報からの網羅的タンパク質間相互作用予測とそのシステム生物学への応用”, 情報処理学会研究報告, 2010-MPS-78(3): 1-9, May 2010.
-  [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=repository_uri&item_id=69426) | [Slide](/) ]
+- **大上雅史**, 松崎由理, 松﨑裕介, 佐藤智之, 秋山泰: "MEGADOCK：立体構造情報からの網羅的タンパク質間相互作用予測とそのシステム生物学への応用”, 情報処理学会研究報告, 2010-MPS-78(3): 1-9, May 2010.
+  [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=repository_uri&item_id=69426) | [Slide](https://www.bi.cs.titech.ac.jp/~ohue/slide/sigmps78.pdf) ]
 
-- **大上雅史**, 松��裕介, 松崎由理, 佐藤智之, 秋山泰: "リランキングを用いたタンパク質ドッキングの精度向上と網羅的タンパク質間相互作用予測への応用", 情報処理学会研究報告, 2010-BIO-20(3): 1-8, Feb 2010.
-  [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=repository_uri&item_id=68042) | [Slide](/) ]
+- **大上雅史**, 松﨑裕介, 松崎由理, 佐藤智之, 秋山泰: "リランキングを用いたタンパク質ドッキングの精度向上と網羅的タンパク質間相互作用予測への応用", 情報処理学会研究報告, 2010-BIO-20(3): 1-8, Feb 2010.
+  [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=repository_uri&item_id=68042) | [Slide](https://www.bi.cs.titech.ac.jp/~ohue/slide/sigbio20.pdf) ]
 
-- 松��裕介, **大上雅史**, 松崎由理, 佐藤智之, 関嶋政和, 秋山泰: “タンパク質の特性に基づく*unbound*ドッキングのための剛体予測手法の改良
+- 松﨑裕介, **大上雅史**, 松崎由理, 佐藤智之, 関嶋政和, 秋山泰: “タンパク質の特性に基づく*unbound*ドッキングのための剛体予測手法の改良
   ”, 情報処理学会研究報告, 2010-BIO-20(4): 1-8, Feb 2010.
   [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=repository_uri&item_id=68043) ]
 
-- **大上雅史**, 松��裕介, 松崎由理, 秋山泰: “網羅的タンパク質間相互作用予測システムにおける判別精度の改良”, 情報処理学会研究報告, 2009-BIO-18(3): 1-8, Sep 2009.
-  [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=repository_uri&item_id=66224) | [http://www.bi.cs.titech.ac.jp/~ohue/slide/sigbio18.pdf](/) ]
+- **大上雅史**, 松﨑裕介, 松崎由理, 秋山泰: “網羅的タンパク質間相互作用予測システムにおける判別精度の改良”, 情報処理学会研究報告, 2009-BIO-18(3): 1-8, Sep 2009.
+  [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=repository_uri&item_id=66224) | [Slide](https://www.bi.cs.titech.ac.jp/~ohue/slide/sigbio18.pdf) ]
 
-- **大上雅史**, 松��裕介, 松崎由理, 佐藤智之, 秋山泰: “物理化学的相互作用の導入による網羅的タンパク質間相互作用予測システムの高精度化”, 情報処理学会研究報告, 2009-BIO-17(11): 1-8, May 2009.
-  [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=repository_uri&item_id=62131) | [http://www.bi.cs.titech.ac.jp/~ohue/slide/sigbio17.pdf](/) ]
+- **大上雅史**, 松﨑裕介, 松崎由理, 佐藤智之, 秋山泰: “物理化学的相互作用の導入による網羅的タンパク質間相互作用予測システムの高精度化”, 情報処理学会研究報告, 2009-BIO-17(11): 1-8, May 2009.
+  [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=repository_uri&item_id=62131) | [Slide](https://www.bi.cs.titech.ac.jp/~ohue/slide/sigbio17.pdf) ]
 
 <a id="content_1_10"></a>
 
 ### 国内会議（査読無） <a id="le003357"></a>
+
+- <strong>大上雅史</strong>, 深層生成モデルによる触媒分子の潜在空間学習と分子設計, [CBI学会2026年大会 SS09-01](https://www.li.comp.isct.ac.jp/conf/cbi2026_ohuelab.html), 2026/10/29, スポンサードセッション
+
+- <strong>大上雅史</strong>, Co-foldingモデルが変えるバーチャルスクリーニング：AI創薬の現在地と次の課題, [CBI学会2026年大会 LS08-01](https://www.li.comp.isct.ac.jp/conf/cbi2026_ohuelab.html), 2026/10/29, ランチョンセミナー
+
+- <strong>大上雅史</strong>, Co-foldingモデルとバーチャルスクリーニングの動向, [CBI学会2026年大会 SS01-02](https://www.li.comp.isct.ac.jp/conf/cbi2026_ohuelab.html), 2026/10/27, スポンサードセッション
+
+- <strong>大上雅史</strong>, AIができることできないこと～AI for Chemistryを考える, [第16回CSJ化学フェスタ D2-06](https://onsite.gakkai-web.net/chemistry/program/?linkanchor=sec57), 2026/10/21, 企画講演
+
+- <strong>大上雅史</strong>, SPReADの背景と制度設計 ― AI for Science推進の立場から, [IIBMP2026](https://www.jsbi.org/iibmp2026/program/special/), 2026/8/28, 大会企画
+
+- <strong>大上雅史</strong>, AI分子設計の現状と課題, [IIBMP2026](https://www.jsbi.org/iibmp2026/program/luncheon/), 2026/8/27, ランチョンセミナー
 
 - **大上雅史**, AIで創薬はラクになったのか？, Laboratory Automation Developers Conference 2024 (LADEC 2024), 2024/9/19. （口頭発表）
 - **Masahito Ohue**, PROTAC Linker Design Using Structural Information, MOE Forum 2024, 2024/9/12. （口頭発表）
@@ -1117,7 +1163,7 @@ home: false
 - Yuta Yamada, Yasushi Yoshikawa, Naoki Wakui, **Masahito Ohue**, Yutaka Akiyama: "Development of Membrane Permeability Prediction Method for Cyclic Peptids with Machine Learning", 第8回生命医薬情報学連合大会 (IIBMP2019), P-54, 2019/9/9-11. (poster)
 - Kazuki Izawa, Kazuki Shibayama, **Masahito Ohue**, Kazuyuki Ishihara, Yutaka Akiyama: "Bacterial community and gene category composition analysis with high-speed homology search tool suggests the difference between periodontal disease and healthy sites", 第8回生命医薬情報学連合大会 (IIBMP2019), P-48, 2019/9/9-11. (poster)
 - Shumpei Matsuno, **Masahito Ohue**, Yutaka Akiyama: "Multidomain protein structure prediction using multimeric interaction residue pair information", 第8回生命医薬情報学連合大会 (IIBMP2019), P-59, 2019/9/9-11. (poster)
-- **大上雅史**: "バイオデ―タと戦う情報学", 情報学の次世代検討会��, 国立情報学研究所, 2019/8/13.
+- **大上雅史**: "バイオデータと戦う情報学", [情報学の次世代検討会Ⅰ](https://www.mext.go.jp/content/20200116-mext_jyohoka01-000004146_3.pdf#page=4), 国立情報学研究所, 2019/8/13.
 - **大上雅史**: "ペプチド創薬時代を支える大規模分子シミュレーション技術および機械学習技術の最新動向", ファーマIT&デジタルエクスポ2019, P-14, 2019年3月.
 - **大上雅史**: "知的創薬基盤：創薬支援のためのタンパク質結合予測システム「ペプチド創薬支援システム」の開発", 2018年度リサーチコンプレックス融合研究報告会, 2019年3月.
 - **大上雅史**: "新しい創薬標的の探索を支えるインフォマティクス技術", 第41回日本分子生物学会年会, 2PW1-11, 2018/11/29.（口頭発表）
@@ -1340,31 +1386,57 @@ home: false
 
 ### 競争的研究資金 <a id="h43fd246"></a>
 
-- 文部科学省 科学研究費助成事業（科学研究費補助金）学術変革領域研究(A) 計画研究, 「bRO5化合物の潜在空間構築と応用のための情報科学」, 23H04887, 2023年4月〜2028年3月、代表 **大上雅史**（直接経費 60,060千円）
+[大上研究室の研究プロジェクトと研究資金一覧](https://www.li.comp.isct.ac.jp/projects)
 
-- 文部科学省 科学研究費助成事業（科学研究費補助金）学術変革領域研究(A) 計画研究（総括班）, 「天然物が織り成す化合物潜在空間が拓く生物活性分子デザイン」, 23H04880, 2023年4月〜2028年3月, 代表：菊地和也（分担）
+- 科学技術振興機構（JST）AI for Science革新的研究推進事業（ARiSE）戦略ターゲット2「[抗原特異的免疫デジタルツインによる生成免疫学の創成](https://www.jst.go.jp/program/arise/project.html)」、2026年度〜2028年度、研究開発代表者：<strong>大上雅史</strong>、共同研究開発代表者：石垣和慶
 
-- 日本学術振興会 科学研究費助成事業（科学研究費補助金）基盤研究(B), 「環状ペプチドの複合体構造データベース構築と分子設計技術の開発」, 23K28186, 2023年4月〜2026年3月, 代表 **大上雅史**（直接経費 18,850千円）
+- 日本IDDMネットワーク 研究助成「iPS細胞由来自己免疫モデルを活用したIL-7R抗体-PROTACによる１型糖尿病の個別化治療と膵島移植評価系の構築」、2026年7月〜2027年8月、代表：<strong>大上雅史</strong>（総額 1,000千円）
 
-- 日本学術振興会 科学研究費助成事業（科学研究費補助金）基盤研究(B), 「スリット膜裏打ち蛋白MAGI-2の機能解析と新規CKD治療薬の開発」, 23K27614, 2023年4月〜2026年3月, 代表：淺沼克彦（分担）
+- 日本学術振興会 科研費 挑戦的研究（萌芽）「タンパク質分解薬を標的タンパク質構造からデザインする」、[26K23906](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-26K23906/)、2026年6月〜2029年3月、代表：<strong>大上雅史</strong>（直接経費 5,000千円）
 
-- 国立研究開発法人 科学技術振興機構（JST） 創発的研究支援事業，「マルチモダリティ創薬を拓くインフォマティクス基盤」，JPMJFR216J，2022年4月〜2025年3月，代表 **大上雅史**（直接経費 25,200千円）
+- 日本学術振興会 科研費 基盤研究(A)「金属触媒インフォマティクスの開拓」、[26H02544](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-26H02544/)、2026年4月〜2030年3月、代表：<strong>大上雅史</strong>（直接経費 47,500千円）
 
-- 国立研究開発法人日本医療研究開発機構（AMED） 生命科学・創薬研究支援基盤事業（BINDS），「スーパーコンピュータ資源及び大規模シミュレーションとAIに基づく創薬・生命科学の支援」，JP22ama121026，2022年4月〜2028年3月，代表：関嶋政和（分担）
+- 日本医療研究開発機構（AMED）B型肝炎創薬実用化等研究事業「高機能性抗体を用いたB型肝炎に対する革新的治療法の開発と病態解明」、2026年4月〜2027年3月、代表：朝比奈靖浩（分担）
 
-- 日本学術振興会 科学研究費助成事業（学術研究助成基金助成金）基盤研究(C)，「野放図なAIを創薬ドメイン知識で使いこなす化合物最適化支援ツール基盤の構築」，22K12258，2022年4月〜2025年3月，代表：山本一樹（分担）
+- 日本医療研究開発機構（AMED）ゲノム創薬基盤推進研究事業「遺伝子変異の機能性スペクトラム統一的解析と次世代創薬連携による創薬シーズ導出」、2025年10月〜2028年3月、代表：難波真一（分担）
 
-- 国立研究開発法人 科学技術振興機構（JST） 戦略的創造研究推進事業（ACT-X）, 「タンパク質を制御するペプチドのデザインAI」, JPMJAX20A3, 2020年12月〜2023年3月, 代表 **大上雅史**（直接経費 7,660千円）
+- 日本学術振興会 科研費 基盤研究(C)「レパトア解析を利用した新規免疫反応評価法による網羅的免疫センシングの開発」、[25K08401](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-25K08401/)、2025年4月〜2028年3月、代表：船越洋平（分担）
 
-- 日本学術振興会 科研費 基盤研究(B), 「タンパク質間相互作用を標的とする薬剤分子設計技術の開発」, 20H04280, 2020年4月-2023年3月, 代表 **大上雅史**（直接経費 13,600千円）
+- 日本医療研究開発機構（AMED）橋渡し研究プログラム「抗原受容体レパトア解析を用いた免疫反応評価法『QASAS法』の事業化に向けた研究～ワクチン評価から網羅的免疫センシングまで～」、2025年4月〜2027年3月、代表：船越洋平（分担）
+
+- 日本医療研究開発機構（AMED）ゲノム創薬基盤推進研究事業「遺伝性免疫不全疾患のVUSへの機能的アノテーションに資する網羅的CRISPR塩基編集法の開発」、2025年4月〜2026年3月、代表：平林茂樹（分担）
+
+- 日本医療研究開発機構（AMED）革新的がん医療実用化研究事業「遺伝性血液腫瘍の発症に関わる病的バリアントの網羅的な同定」、2025年4月〜2026年3月、代表：平林茂樹（分担）
+
+- 日本IDDMネットワーク 研究助成「免疫調節ペプチドによる１型糖尿病治療薬の開発」、2024年11月〜2027年3月、代表：<strong>大上雅史</strong>（総額 7,490千円）
+
+- 日本IDDMネットワーク 研究助成「AI創薬によるADC/APC設計支援」、2024年10月〜2025年9月、代表：<strong>大上雅史</strong>（総額 1,000千円）
+
+- 文部科学省 科学研究費助成事業（科学研究費補助金）学術変革領域研究(A) 計画研究, 「bRO5化合物の潜在空間構築と応用のための情報科学」, [23H04887](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PLANNED-23H04887/), 2023年4月〜2028年3月、代表 **大上雅史**（直接経費 46,200千円、総額 60,060千円）
+
+- 文部科学省 科学研究費助成事業（科学研究費補助金）学術変革領域研究(A) 計画研究（総括班）, 「天然物が織り成す化合物潜在空間が拓く生物活性分子デザイン」, [23H04880](https://kaken.nii.ac.jp/ja/grant/KAKENHI-ORGANIZER-23H04880/), 2023年4月〜2028年3月, 代表：菊地和也（分担）
+
+- 日本学術振興会 科学研究費助成事業（科学研究費補助金）基盤研究(B), 「環状ペプチドの複合体構造データベース構築と分子設計技術の開発」, [23K28186](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-23K28186/), 2023年4月〜2026年3月, 代表 **大上雅史**（直接経費 14,500千円、総額 18,850千円）
+
+- 日本学術振興会 科学研究費助成事業（科学研究費補助金）基盤研究(B), 「スリット膜裏打ち蛋白MAGI-2の機能解析と新規CKD治療薬の開発」, [23K27614](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-23K27614/), 2023年4月〜2026年3月, 代表：淺沼克彦（分担）
+
+- 国立研究開発法人 科学技術振興機構（JST） 創発的研究支援事業，「マルチモダリティ創薬を拓くインフォマティクス基盤」，JPMJFR216J，2022年4月〜2029年3月，代表 **大上雅史**（総額 70,980千円）
+
+- 国立研究開発法人日本医療研究開発機構（AMED） 生命科学・創薬研究支援基盤事業（BINDS），「スーパーコンピュータ資源及び大規模シミュレーションとAIに基づく創薬・生命科学の支援」，JP22ama121026，2022年4月〜2027年3月，代表：関嶋政和（分担）
+
+- 日本学術振興会 科学研究費助成事業（学術研究助成基金助成金）基盤研究(C)，「野放図なAIを創薬ドメイン知識で使いこなす化合物最適化支援ツール基盤の構築」，[22K12258](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-22K12258/)，2022年4月〜2025年3月，代表：山本一樹（分担）
+
+- 国立研究開発法人 科学技術振興機構（JST） 戦略的創造研究推進事業（ACT-X）, 「タンパク質を制御するペプチドのデザインAI」, JPMJAX20A3, 2020年12月〜2023年3月（加速フェーズ 2023年4月〜2024年3月）, 代表 **大上雅史**（加速フェーズを含む総額 16,458千円）
+
+- 日本学術振興会 科研費 基盤研究(B), 「タンパク質間相互作用を標的とする薬剤分子設計技術の開発」, [20H04280](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-20H04280/), 2020年4月-2023年3月, 代表 **大上雅史**（直接経費 13,600千円）
 
 - 公益財団法人 上原記念生命科学財団　研究奨励金, 「創薬至適化合物を選出する深層ランク学習」, 2020年1月-2021年4月, 代表 **大上雅史**（直接経費 2,000千円）
 
 - 公益財団法人 みずほ学術振興財団　第63回工学研究助成, 「生体分子構造の高速な類似度計算手法の開発」, 2020年4月-2022年3月、代表 **大上雅史**, （直接経費 2,000千円）
 
-- 日本学術振興会 科研費 若手研究，「ミトコンドリアを取り巻く未知のインタラクトームの予測と実証」，18K18149, 2018年4月-2021年3月，代表: **大上雅史**（直接経費 3,300千円）．
+- 日本学術振興会 科研費 若手研究，「ミトコンドリアを取り巻く未知のインタラクトームの予測と実証」，[18K18149](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-18K18149/), 2018年4月-2021年3月，代表: **大上雅史**（直接経費 3,300千円）．
 
-- 日本学術振興会 科研費 基盤研究(C)，「ヒューマンコンピュテーションと計算創薬の融合的実装による創薬計算科学の深化」，18K11523, 2018年4月-2022年3月，代表: 山本一樹. （分担: **大上雅史**, 森脇由隆）
+- 日本学術振興会 科研費 基盤研究(C)，「ヒューマンコンピュテーションと計算創薬の融合的実装による創薬計算科学の深化」，[18K11523](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-18K11523/), 2018年4月-2021年3月，代表: 山本一樹. （分担: **大上雅史**, 森脇由隆）
 
 - 日本医療研究開発機構 (AMED) 創薬等ライフサイエンス研究支援基盤事業, 「大規模分子シミュレーションによるインシリコスクリーニング支援と構造インフォマティクス技術の高度化」, 2017年4月-2022年3月, 代表: 関嶋政和.（分担: 秋山泰, 小長谷明彦, 石田貴士, **大上雅史**）
 
@@ -1404,8 +1476,8 @@ home: false
 
 ### 学位論文 <a id="hd605012"></a>
 
-- 博士論文：[Protein‒Protein Interaction Network Prediction Based on Tertiary Structure Data](/)，東京工業大学 大学院情報理工学研究科 計算工学専攻（博士(工学)）
-  - 情報処理学会研究会推薦博士論文に選ばれました [ [link](http://www.ipsj.or.jp/magazine/hakase/BIO01.html) ]
+- 博士論文：[Protein-Protein Interaction Network Prediction Based on Tertiary Structure Data](https://t2r2.star.titech.ac.jp/rrws/file/CTT100666824/ATD100000413/thesis_11D38020_MasahitoOhue.pdf)，東京工業大学 大学院情報理工学研究科 計算工学専攻（博士(工学)）
+  - 情報処理学会研究会推薦博士論文に選ばれました [ [link](https://www.ipsj.or.jp/magazine/hakase/BIO01.html) ]
 - 修士論文：立体構造情報に基づく網羅的タンパク質間相互作用予測に関する研究，東京工業大学 大学院情報理工学研究科 計算工学専攻（修士(工学)）
 - 学士論文：物理化学的相互作用の導入によるタンパク質間相互作用予測の高精度化，東京工業大学 工学部 情報工学科
 - 準学士論文：遺伝子発現データ解析のための新しい属性選択手法の提案，石川工業高等専門学校電子情報工学科

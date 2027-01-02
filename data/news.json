@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-30",
+    "ja": "タンパク質間ドッキングソフトウェア「MEGADOCK 4.2.0」を公開しました。CPU版・GPU版ともに独自の高速フーリエ変換（FFT）を実装しました。",
+    "en": "We released MEGADOCK 4.2.0 for protein docking. Both the CPU and GPU versions now use our own fast Fourier transform implementations.",
+    "url": "https://github.com/akiyamalab/MEGADOCK/releases/tag/4.2.0"
+  },
+  {
     "date": "2026-12-18",
     "ja": "化学言語モデルを用いて化合物の天然物らしさを評価する「CLaM-NP Score」の論文がChemical Biology & Drug Design誌に掲載されました。",
     "en": "Our paper on CLaM-NP Score, a method for evaluating natural product likeness using chemical language models, was published in Chemical Biology & Drug Design.",
@@ -12,10 +18,10 @@
     "url": "https://doi.org/10.1021/acs.jcim.6c03341"
   },
   {
-    "date": "2026-12-01",
-    "ja": "第5回日本抗体学会学術大会（12月9〜11日、福岡）で、大上が抗体設計に関する依頼講演を行いました。",
-    "en": "Ohue gave an invited talk on computational antibody design at the 5th Annual Meeting of the Japanese Antibody Society, held in Fukuoka on December 9–11.",
-    "url": "https://www.li.comp.isct.ac.jp/20261201-1992"
+    "date": "2026-12-11",
+    "ja": "第5回日本抗体学会学術大会（福岡）で、大上が「情報科学による抗体デザイン ― エピトープ指向設計から多目的最適化・免疫デジタルツインへ」と題して依頼講演を行いました。",
+    "en": "Ohue gave an invited talk on computational antibody design, covering epitope-aware design, multi-objective optimization and immune digital twins, at the 5th Annual Meeting of the Japanese Antibody Society in Fukuoka.",
+    "url": "https://www.li.comp.isct.ac.jp/wp-content/uploads/2026/12/antibody2026_ohuelab.html"
   },
   {
     "date": "2026-10-27",

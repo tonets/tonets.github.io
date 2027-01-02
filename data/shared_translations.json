@@ -78,6 +78,15 @@
     }
   ],
   "research": [
+    {"ja": "抗体設計と免疫デジタルツイン", "en": "Antibody design and immune digital twins"},
+    {"ja": "抗体が抗原のどの部位に結合するかを予測し、狙った部位を認識する抗体を設計する研究に取り組んでいます。アステラス製薬との共同研究では、AIによる抗体設計と実験による選抜を組み合わせた手法を開発しました。", "en": "We study where antibodies bind to antigens and how to design antibodies that recognize a chosen site. In collaboration with Astellas Pharma, we developed a method that combines AI-based antibody design with experimental screening."},
+    {"ja": "複数の変異を含むネットワークを用いたタンパク質の結合自由エネルギー変化の予測", "en": "Predicting changes in protein binding free energy using networks of multiple mutations"},
+    {"ja": "抗原特異的免疫デジタルツインによる生成免疫学の創成（研究開発代表者）", "en": "Generative immunology with antigen-specific immune digital twins (project lead)"},
+    {"ja": "化学言語モデルと分子設計", "en": "Chemical language models and molecular design"},
+    {"ja": "分子構造を文字列で表し、その並び方を学習する化学言語モデルを研究しています。天然物に似た化合物の生成や評価、化学反応に適した触媒の設計に応用しています。", "en": "Our chemical language models learn patterns in string representations of molecular structures. We use them to generate and evaluate natural product-like compounds and to design catalysts for specific reactions."},
+    {"ja": "化合物の天然物らしさの評価", "en": "Scoring natural product likeness"},
+    {"ja": "天然物に似た化合物の生成", "en": "Generating natural product-like compounds"},
+    {"ja": "反応情報に基づく触媒の設計", "en": "Designing catalysts using reaction information"},
     {
       "ja": "タンパク質間の相互作用は，体内での酵素反応や細胞内外での情報伝達の基本となり，生命活動の根幹を支えています．我々はタンパク質の立体構造に基づくドッキング計算から，相互作用をするタンパク質ペアを高速に予測する方法を研究しています．",
       "en": "Protein interactions underlie enzyme reactions and cellular signaling. We use structure-based docking to rapidly identify protein pairs that may interact."
@@ -107,8 +116,8 @@
       "en": "We develop machine learning methods that use measured activity data to predict the activity of unseen compounds against a target."
     },
     {
-      "ja": "FFT-baseのドッキングアルゴリズムを踏襲しながらも，スコアモデルの改良やスレッド並列化などによって",
-      "en": "Its FFT-based docking algorithm combines an improved scoring model with thread-level parallelism"
+      "ja": "CPUやGPUで高速フーリエ変換（FFT）を使い、多数の結合の向きと位置を効率よく評価します。",
+      "en": "It uses fast Fourier transforms (FFTs) on CPUs or GPUs to evaluate many possible binding orientations and positions."
     },
     {
       "ja": "これらの疾病に関わる創薬ターゲットとして，アポトーシスパスウェイ中のタンパク質群が注目されています．",
@@ -225,10 +234,6 @@
     {
       "ja": "制御された細胞の自殺機構です．",
       "en": "that contributes to the maintenance of an organism."
-    },
-    {
-      "ja": "高速な計算を実現しています．",
-      "en": "to achieve fast computation."
     },
     {
       "ja": "タンパク質間ドッキング予測",

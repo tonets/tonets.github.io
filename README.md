@@ -41,7 +41,9 @@ GitHubのWeb画面で対象のMarkdownを開き、編集してコミットすれ
 
 | 内容 | 編集ファイル |
 | --- | --- |
-| トップ・最近のニュース | `content/_index.md` |
+| 日英トップのニュース | `data/news.json` |
+| 各ニュースの関連リンク | `content/news-recent.md` |
+| 基本情報・連絡先 | `data/person.json` |
 | プロフィール | `content/profile.md` |
 | 研究内容 | `content/research.md` |
 | 研究成果 | `content/publications.md` |
@@ -50,7 +52,8 @@ GitHubのWeb画面で対象のMarkdownを開き、編集してコミットすれ
 | 所属希望の方へ | `content/join.md` |
 | 英語トップ | `content/en/_index.md` |
 | 英語プロフィール | `content/en/profile.md` |
-| 英語業績 | `content/en/publications.md` |
+| 英語業績の見出し | `data/shared_translations.json` |
+| ソフトウェア | `content/software.md` |
 | 見た目 | `static/assets/site.css` |
 
 新しい画像は `static/assets/` に置き、Markdownでは `![説明](/assets/filename.png)` と記述する。サイト内リンクは `[プロフィール](/profile/)` のように記述する。GitHub Pagesでサブディレクトリ配下へ公開する場合も、テンプレートがパスを調整する。
@@ -86,9 +89,9 @@ python3 scripts/check_site.py public
 - 旧サイトで未作成のページへの編集用リンク18件は除去し、見えていた項目名は残した。
 - 旧サイトの重複アンカー1件を一意に修正した。
 - 外部サイト、DropboxのCV・論文ファイルなどは元のリンクを維持しており、その継続公開までは保証しない。
-- 旧PukiWikiは変更していない。新サイトの公開後に旧環境の停止を別途実施する必要がある。
+- 旧PukiWikiは変更していない。研究成果と研究内容から旧サーバーの `~ohue/paper/` と `~ohue/slide/` 配下の静的PDFに直接リンクしている。旧サーバーの停止前に、これらのPDFの移転とリンクの更新が必要である。
 
-`data/migration.json` にページとURL、画像、取得できなかった画像の対応を記録している。本文中のすべての内部リンク・見出しアンカー・画像参照は `scripts/check_site.py` で検証する。
+`data/migration.json` にページとURL、画像、取得できなかった画像の対応を記録している。本文中のすべての内部リンク・見出しアンカー・画像参照は `scripts/check_site.py` で検証する。文字化けを示す置換文字や、資料リンクが誤ってトップページを指す場合も検出する。
 
 ## 権利
 

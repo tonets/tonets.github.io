@@ -4,14 +4,17 @@ locale: "ja"
 toc: false
 ---
 
+- 2026/12/30　タンパク質間ドッキングソフトウェア「MEGADOCK 4.2.0」を公開しました。CPU版・GPU版ともに独自の高速フーリエ変換（FFT）を実装しました。
+  - [リリースノート](https://github.com/akiyamalab/MEGADOCK/releases/tag/4.2.0)・[ソフトウェアと関連資料](/software/)
+
 - 2026/12/18　化学言語モデルを用いて化合物の天然物らしさを評価する「CLaM-NP Score」の論文がChemical Biology & Drug Design誌に掲載されました。
   - [CLaM-NP Score掲載論文](https://doi.org/10.1111/cbdd.70450)
 
 - 2026/12/16　複数の変異を含むネットワークを用いてタンパク質の結合自由エネルギー変化を予測する「ProtMutMap」の論文がJournal of Chemical Information and Modeling誌に掲載されました。
   - [ProtMutMap掲載論文](https://doi.org/10.1021/acs.jcim.6c03341)
 
-- 2026/12/1　第5回日本抗体学会学術大会（12月9〜11日、福岡）で、大上が抗体設計に関する依頼講演を行いました。
-  - [大上研究室による発表一覧](https://www.li.comp.isct.ac.jp/20261201-1992)
+- 2026/12/11　第5回日本抗体学会学術大会（福岡）で、大上が「情報科学による抗体デザイン ― エピトープ指向設計から多目的最適化・免疫デジタルツインへ」と題して依頼講演を行いました。
+  - [依頼講演 C-29・大上研究室の発表一覧](https://www.li.comp.isct.ac.jp/wp-content/uploads/2026/12/antibody2026_ohuelab.html)・[研究室からの開催前のお知らせ](https://www.li.comp.isct.ac.jp/20261201-1992)
 
 - 2026/10/27　アステラス製薬との共同研究による抗体設計手法「SANDAN」の論文がAntibody Therapeutics誌に掲載されました。
   - [Antibody Therapeutics掲載論文](https://doi.org/10.1093/abt/tbag054)
@@ -25,7 +28,7 @@ toc: false
 - 2026/4/3　Science Tokyo Newsに大上研で開発された触媒生成AIであるCatDRXが紹介されました。
   - 未知の触媒をつくりだせ：新たなAI「CatDRX」を開発 | Science Tokyo - 東京科学大学　<https://www.isct.ac.jp/ja/news/zd4g1bt66ojl>
 
-- 2026/4/1　東京科学大学にAI-Science Nexusセンターが設立されました。大上は生命・医科学AI部門を兼担します。
+- 2026/4/1　東京科学大学に[AI-Science Nexusセンター](https://www.aisnec.nii.isct.ac.jp/)が設立されました。大上は生命・医科学AI部門を兼担します。
 
 - 2026/3/31　Science Tokyo NewsでEU-OPENSCREENのコンペティションの結果についての記事が掲載されました。
   - 東京科学大学 大上研究室の学生チームが国際機械学習コンペで世界1位 | Science Tokyo - 東京科学大学 <https://www.isct.ac.jp/ja/news/nfludi0msd3h>

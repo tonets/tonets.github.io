@@ -37,7 +37,7 @@ home: false
 - 東京科学大学 情報理工学院 情報工学系 知能情報コース 修士課程／博士後期課程
 
 から学生を受け入れています。
-入試に関する情報は、[東京科学大学のウェブサイト](http://www.isct.ac.jp)を御覧ください。
+入試日程や出願方法は、[東京科学大学の入試情報](https://admissions.isct.ac.jp/ja/)をご覧ください。
 
 <a id="content_1_4"></a>
 
@@ -47,7 +47,7 @@ home: false
 
 <a id="content_1_5"></a>
 
-#### 研究指導依託学生 <a id="i568b52d"></a>
+#### 研究指導委託学生 <a id="i568b52d"></a>
 
 他学院・他大学等に在籍したまま，研究指導委託という形で当研究室で研究を行うことが可能です．
 ただし，双方の研究室の合意が取れた場合に限ります．希望する方はまずメールでお問い合わせ下さい．
@@ -80,24 +80,24 @@ home: false
 
 #### For those interested in applying for a research student position at the School of Computing, Institute of Science Tokyo <a id="kc31f4f3"></a>
 
-Thank you for your interest in Science Tokyo and the Ohue Laboratory. Unfortunately, we do not accept research students unless there are special circumstances. Due to the high competition rate for entrance exams, it is not realistic for us to accept someone who has not yet passed the exam. We apologize for the inconvenience. However, we encourage you to explore options such as the MEXT Scholarship offered through the recommendation of the Japanese embassy, or the International Graduate Program (IGP(C)) entrance exams conducted by Science Tokyo. For more information on the admission process, please refer to the official website of the university. If you are successful in passing any of these official entrance exams, we would be more than happy to welcome you to our laboratory. We wish you the best of luck in your future endeavors.
+Thank you for your interest in Science Tokyo and the Ohue Laboratory. Unfortunately, we do not accept research students unless there are special circumstances. Due to the high competition rate for entrance exams, it is not realistic for us to accept someone who has not yet passed the exam. We apologize for the inconvenience. However, we encourage you to explore options such as the MEXT Scholarship offered through the recommendation of the Japanese embassy, or the International Graduate Program (IGP(C)) entrance exams conducted by Science Tokyo. For more information on the admission process, please refer to the [official admissions website](https://admissions.isct.ac.jp/en/). If you are successful in passing any of these official entrance exams, we would be more than happy to welcome you to our laboratory. We wish you the best of luck in your future endeavors.
 
 <a id="content_1_11"></a>
 
 #### 致希望申请东京科学大学计算学院研究生职位的申请者 <a id="k5885c60"></a>
 
-感谢您对东京科学大学及大上研究室的关注。不幸的是，除非有特殊情况，我们通常不接受研究生。由于入学考试的竞争非常激烈，提前接收尚未通过考试的学生是不现实的。对此给您带来的不便，我们深表歉意。然而，您可以考虑通过日本大使馆推荐的MEXT奖学金，或者参加东京科学大学的国际研究生项目（IGP(C)）入学考试。有关入学考试的详细信息，请参阅本校官方网站。如果您通过了这些正式的入学考试，我们将非常乐意欢迎您加入我们的研究室。祝您在未来的学术道路上取得成功。
+感谢您对东京科学大学及大上研究室的关注。不幸的是，除非有特殊情况，我们通常不接受研究生。由于入学考试的竞争非常激烈，提前接收尚未通过考试的学生是不现实的。对此给您带来的不便，我们深表歉意。然而，您可以考虑通过日本大使馆推荐的MEXT奖学金，或者参加东京科学大学的国际研究生项目（IGP(C)）入学考试。有关入学考试的详细信息，请参阅[本校招生网站](https://admissions.isct.ac.jp/en/)。如果您通过了这些正式的入学考试，我们将非常乐意欢迎您加入我们的研究室。祝您在未来的学术道路上取得成功。
 
 <a id="content_1_12"></a>
 
 #### 도쿄 과학대학 컴퓨팅 학부 연구생 지원을 희망하는 분들께 <a id="kd55e0fd"></a>
 
 감사합니다. 도쿄 과학대학 및 오우에 연구실에 관심을 가져주셔서 감사합니다. 아쉽게도 특별한 사유가 없는 한 연구생을 받지 않습니다. 입시 경쟁률이 높기 때문에, 합격 여부가 확실하지 않은 분을 먼저 받아들이는 것은 현실적이지 않기 때문입니다. 도움을 드리지 못해 죄송합니다.
-그러나 일본 대사관 추천으로 국비 유학생을 모집하는 MEXT 장학금이나, 도쿄 과학대학에서 시행하는 국제 대학원 프로그램 IGP(C) 등의 입학 시험을 검토해 보시기 바랍니다. 본교의 입학 시험에 대한 자세한 내용은 본교 웹사이트 안내를 참고해 주십시오. 이러한 정규 입학 시험에 합격하신다면, 저희 연구실에 기꺼이 모시고 싶습니다.
+그러나 일본 대사관 추천으로 국비 유학생을 모집하는 MEXT 장학금이나, 도쿄 과학대학에서 시행하는 국제 대학원 프로그램 IGP(C) 등의 입학 시험을 검토해 보시기 바랍니다. 본교의 입학 시험에 대한 자세한 내용은 [입학 안내 웹사이트](https://admissions.isct.ac.jp/en/)를 참조해 주십시오. 이러한 정규 입학 시험에 합격하신다면, 저희 연구실에 기꺼이 모시고 싶습니다.
 앞으로의 성공을 기원합니다.
 
 <a id="content_1_13"></a>
 
 #### 当研究室に「研究生」として入学を希望されている方へ <a id="r127791c"></a>
 
-Science Tokyoおよび大上研究室に興味を持っていただき、ありがとうございます。残念ながら、私たちの研究室は特別な理由がない限り研究生を受け入れません。入試の倍率が高いため、合格できるかどうかがまだ判らない方を先に受け入れるということが、全く現実的ではないためです。お役にたてませんがどうかご了承ください。日本国大使館推薦による国費外国人留学生の募集 (MEXT Scholarship) や、あるいは東京科学大学が実施している国際大学院プログラム, IGP(C)などと呼ばれる入学試験があります。本学の入学試験については、本学ウェブサイトの案内をご参照ください。これらの正規の入学試験に合格されれば、喜んで貴君を研究室に迎え入れたいと思います。ご活躍をお祈りいたします。
+Science Tokyoおよび大上研究室に興味を持っていただき、ありがとうございます。残念ながら、私たちの研究室は特別な理由がない限り研究生を受け入れません。入試の倍率が高いため、合格できるかどうかがまだ判らない方を先に受け入れるということが、全く現実的ではないためです。お役にたてませんがどうかご了承ください。日本国大使館推薦による国費外国人留学生の募集 (MEXT Scholarship) や、あるいは東京科学大学が実施している国際大学院プログラム, IGP(C)などと呼ばれる入学試験があります。本学の入学試験については、[入試情報](https://admissions.isct.ac.jp/ja/)をご参照ください。これらの正規の入学試験に合格されれば、喜んで貴君を研究室に迎え入れたいと思います。ご活躍をお祈りいたします。

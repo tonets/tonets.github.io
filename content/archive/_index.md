@@ -4,11 +4,11 @@ locale: "ja"
 toc: false
 ---
 
-既存サイトから移行した公開ページの一覧です。
+日本語・英語の公開ページと、旧サイトから移行した記録の一覧です。
 
 - [BioPython](/notes/biopython/)
-- [English page](/en/)
-- [FrontPage](/)
+- [トップページ](/)
+- [English homepage](/en/)
 - [Masahito Ohue](/archive/old-home/)
 - [PDB toolbox](/notes/pdb-toolbox/)
 - [PDBのchain名を変える](/notes/pdb-rename-chain/)
@@ -17,7 +17,11 @@ toc: false
 - [PDBを綺麗にする](/notes/pdb-clean/)
 - [PHP](/notes/php/)
 - [Profile](/en/profile/)
+- [Research](/en/research/)
 - [Publications](/en/publications/)
+- [Awards](/en/awards/)
+- [News archive](/en/news/)
+- [Join the laboratory](/en/join/)
 - [PyMOL](/notes/pymol/)
 - [TSUBAME関連](/notes/tsubame/)
 - [W8F5 seminar](/archive/w8f5-seminar/)
@@ -46,8 +50,7 @@ toc: false
 - [編曲](/other/arrangements/)
 - [行頭にスペースを入れるワンライナー](/notes/indent-text/)
 - [覚え書き/研究室新メンバー向けのTips](/notes/new-members/)
+- [ニュース詳細（2024〜2026年）](/news-recent/)
 - [過去のニュース](/news/)
 - [音楽系雑記](/other/music/)
 - [麻雀](/other/mahjong/)
-
-- [ニュース詳細（2022〜2026年）](/news-recent/)

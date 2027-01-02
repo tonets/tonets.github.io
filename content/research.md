@@ -11,11 +11,27 @@ home: false
 <a id="content_1_0"></a><a id="bac36443"></a>
 <a id="content_1_1"></a>
 
+### 抗体設計と免疫デジタルツイン <a id="antibody-design"></a>
+
+抗体が抗原のどの部位に結合するかを予測し、狙った部位を認識する抗体を設計する研究に取り組んでいます。アステラス製薬との共同研究では、AIによる抗体設計と実験による選抜を組み合わせた手法を開発しました。
+
+- [SANDAN](https://doi.org/10.1093/abt/tbag054) · *Antibody Therapeutics* (2026)
+- [ProtMutMap](https://doi.org/10.1021/acs.jcim.6c03341) · 複数の変異を含むネットワークを用いたタンパク質の結合自由エネルギー変化の予測
+- [JST ARiSE](https://www.jst.go.jp/program/arise/project.html) · 抗原特異的免疫デジタルツインによる生成免疫学の創成（研究開発代表者）
+
+### 化学言語モデルと分子設計 <a id="chemical-language-models"></a>
+
+分子構造を文字列で表し、その並び方を学習する化学言語モデルを研究しています。天然物に似た化合物の生成や評価、化学反応に適した触媒の設計に応用しています。
+
+- [CLaM-NP Score](https://doi.org/10.1111/cbdd.70450) · 化合物の天然物らしさの評価 · [GitHub](https://github.com/ohuelab/clamnp)
+- [NPGPT](https://doi.org/10.1007/s11227-024-06860-w) · 天然物に似た化合物の生成 · [GitHub](https://github.com/ohuelab/npgpt)
+- [CatDRX](https://doi.org/10.1038/s42004-025-01732-7) · 反応情報に基づく触媒の設計 · [GitHub](https://github.com/ohuelab/CatDRX)
+
 ### ペプチド創薬・中分子創薬 <a id="q39ae229"></a>
 
 - Takashi Tajimi, Naoki Wakui, Keisuke Yanagisawa, Yasushi Yoshikawa, **Masahito Ohue**, Yutaka Akiyama: Computational prediction of plasma protein binding of cyclic peptides from small molecule experimental data using sparse modeling techniques, *BMC Bioinformatics*, 19(Suppl 19): 527, 2018. doi: 10.1186/s12859-018-2529-z
     
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/30598072) | [Journal Website](https://doi.org/10.1186/s12859-018-2529-z) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/30598072/) | [Journal Website](https://doi.org/10.1186/s12859-018-2529-z) ]
 
 - 「ペプチド創薬の最前線」, 木曽良明監修, シーエムシー出版, 2019/5/14. （分担執筆: 秋山泰, **大上雅史**, 吉川寧, 和久井直樹: 第8章 中分子創薬に適した特性を有する環状ペプチドのインシリコ設計, pp. 70-78）  
   <https://www.cmcbooks.co.jp/products/detail.php?product_id=5619>
@@ -32,7 +48,7 @@ home: false
 
 - **Masahito Ohue**, Shogo D. Suzuki, Yutaka Akiyama: Learning-to-rank technique based on ignoring meaningless ranking orders between compounds, *Journal of Molecular Graphics and Modelling*, 92:192-200, 2019. doi: 10.1016/j.jmgm.2019.07.009
     
-  [ PubMed | [Journal Website](https://doi.org/10.1016/j.jmgm.2019.07.009) | [github](https://github.com/akiyamalab/SPDRank) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/31377536/) | [Journal Website](https://doi.org/10.1016/j.jmgm.2019.07.009) | [github](https://github.com/akiyamalab/SPDRank) ]
 
 - Shogo D. Suzuki, **Masahito Ohue**, Yutaka Akiyama: PKRank: A novel learning-to-rank method for ligand-based virtual screening using pairwise kernel and RankSVM, *Artificial Life and Robotics*, **23**(2): 205-212, 2018. doi: 10.1007/s10015-017-0416-8
     
@@ -61,9 +77,9 @@ home: false
 
 Beta分布を利用した新しい近傍正則化付ロジスティック行列因子分解法を開発しました。
 
-- Tomohiro Ban, **Masahito Ohue**, Yutaka Akiyama: NRLMFβ: Beta-distribution-rescored Neighborhood Regularized Logistic Matrix Factorization for Improving Performance of Drug–Target Interaction Prediction, *Biochemistry and Biophysics Reports*, 18:100615, 2019. doi: 10.1016/j.bbrep.2019.01.008
+- Tomohiro Ban, **Masahito Ohue**, Yutaka Akiyama: NRLMFβ: Beta-distribution-rescored Neighborhood Regularized Logistic Matrix Factorization for Improving the Performance of Drug–Target Interaction Prediction, *Biochemistry and Biophysics Reports*, 18:100615, 2019. doi: 10.1016/j.bbrep.2019.01.008
     
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/30793050) | [Journal Website](https://doi.org/10.1016/j.bbrep.2019.01.008) | [github](https://github.com/akiyamalab/NRLMFb) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/30793050/) | [Journal Website](https://doi.org/10.1016/j.bbrep.2019.01.008) | [github](https://github.com/akiyamalab/NRLMFb) ]
 
 <a id="content_1_7"></a>
 
@@ -72,9 +88,8 @@ Beta分布を利用した新しい近傍正則化付ロジスティック行列�
 ベイズ最適化 (GP-MI法) によってDTI予測の学習にかかる時間を約10倍高速化しました。
 
 - Tomohiro Ban, **Masahito Ohue**, Yutaka Akiyama: Efficient Hyperparameter Optimization by Using Bayesian Optimization for Drug-Target Interaction Prediction, In *Proceedings of the 7th IEEE International Conference on Computational Advances in Bio and Medical Sciences (ICCABS 2017)*, 8 pages, Orlando, FL, USA, October 19-21, 2017. doi: 10.1109/ICCABS.2017.8114299   
-  [ [Download](/)\* | [IEEE Xplore](https://doi.org/10.1109/ICCABS.2017.8114299) | Slide ]
+  [ [Download](https://www.bi.cs.titech.ac.jp/~ohue/paper/Ban-IEEE-ICCABS2017.pdf)\* | [IEEE Xplore](https://doi.org/10.1109/ICCABS.2017.8114299) | [GitHub](https://github.com/akiyamalab/BO-DTI/) ]
   　\*2017 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.
-  <http://www.github.com/akiyamalab/BO-DTI>
 
 <a id="content_1_8"></a>
 
@@ -98,11 +113,11 @@ Beta分布を利用した新しい近傍正則化付ロジスティック行列�
 
 - Keisuke Yanagisawa, Shunta Komine, Shogo D. Suzuki, **Masahito Ohue**, Takashi Ishida, Yutaka Akiyama: Spresso: An ultrafast compound pre-screening method based on compound decomposition, *Bioinformatics*, **33**(23): 3836-3843, 2017. doi: 10.1093/bioinformatics/btx178
     
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/28369284) | [Journal Website](https://doi.org/10.1093/bioinformatics/btx178) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/28369284/) | [Journal Website](https://doi.org/10.1093/bioinformatics/btx178) ]
 
 - Keisuke Yanagisawa, Shunta Komine, Rikuto Kubota, **Masahito Ohue**, Yutaka Akiyama: Optimization of memory use of fragment extension-based protein-ligand docking with an original fast minimum cost flow algorithm, *Computational Biology and Chemistry*, **74**: 399-406, 2018. doi: 10.1016/j.compbiolchem.2018.03.013 (In Proc. APBC2018)
     
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/29628156) | [Journal Website](https://doi.org/10.1016/j.compbiolchem.2018.03.013) | [slide](https://www.dropbox.com/s/c3bktwvfzh6qkpl/APBC2018_yanagisawa.pdf?dl=1) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/29628156/) | [Journal Website](https://doi.org/10.1016/j.compbiolchem.2018.03.013) | [slide](https://www.dropbox.com/s/c3bktwvfzh6qkpl/APBC2018_yanagisawa.pdf?dl=1) ]
 
 <a id="content_1_10"></a>
 
@@ -111,7 +126,7 @@ Beta分布を利用した新しい近傍正則化付ロジスティック行列�
 
 - Takanori Hayashi, Yuri Matsuzaki, Keisuke Yanagisawa, **Masahito Ohue**\*, Yutaka Akiyama\*: MEGADOCK-Web: an integrated database of high-throughput structure-based protein-protein interaction predictions, *BMC Bioinformatics*, **19**(Suppl 4): 62, 2018. doi: 10.1186/s12859-018-2073-x (In Proc. APBC2018)
     
-  [ [PubMed](https://www.ncbi.nlm.nih.gov/pubmed/29745830) | [Journal Website](https://doi.org/10.1186/s12859-018-2073-x) | [slide](https://www.dropbox.com/s/r4dzfi3s78j3t6g/MEGADOCK-Web-slide.pdf?dl=1) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/29745830/) | [Journal Website](https://doi.org/10.1186/s12859-018-2073-x) | [slide](https://www.dropbox.com/s/r4dzfi3s78j3t6g/MEGADOCK-Web-slide.pdf?dl=1) ]
 
 - **大上雅史**, 林孝紀, 秋山泰: タンパク質間相互作用と複合体構造の予測結果を検索できるウェブサイト「MEGADOCK-Web」, 実験医学, 2019年6月号, Vol.37, No.9, pp. 1469-1474, 2019/5/20.   
   [ [羊土社](https://www.yodosha.co.jp/jikkenigaku/book/9784758125208) ]
@@ -120,13 +135,12 @@ Beta分布を利用した新しい近傍正則化付ロジスティック行列�
 
 ### MEGADOCK <a id="hcb43714"></a>
 
-[![http://www.bi.cs.titech.ac.jp/megadock/megadock-logo-ss.png](/assets/e332429c7bfb.png)](http://www.bi.cs.titech.ac.jp/megadock/megadock-logo-ss.png)
+[![MEGADOCK](/assets/e332429c7bfb.png)](https://github.com/akiyamalab/MEGADOCK)
 
 タンパク質の立体構造情報を利用するタンパク質間相互作用予測システムです．  
-FFT-baseのドッキングアルゴリズムを踏襲しながらも，スコアモデルの改良やスレッド並列化などによって
-高速な計算を実現しています．
+CPUやGPUで高速フーリエ変換（FFT）を使い、多数の結合の向きと位置を効率よく評価します。
 
-詳しくはこちら：[ソフトウェア](/software/)  
+詳しくはこちら：[ソフトウェア](/software/) · [GitHub](https://github.com/akiyamalab/MEGADOCK) · [Google Colab](https://colab.research.google.com/github/ohuelab/MEGADOCK-on-Colab/blob/main/MEGADOCK_on_Colab.ipynb)\
 NVIDIA Application Catalogにも掲載されています：<https://www.nvidia.com/en-us/data-center/gpu-accelerated-applications/catalog/>
 
 <a id="content_1_12"></a>
@@ -139,7 +153,7 @@ NVIDIA Application Catalogにも掲載されています：<https://www.nvidia.c
 
 - **Masahito Ohue**†, Yuri Matsuzaki†, Nobuyuki Uchikoga, Takashi Ishida, Yutaka Akiyama: "MEGADOCK: An all-to-all protein-protein interaction prediction system using tertiary structure data", *Protein and Peptide Letters*, **21**(8): 766-778, 2014.
     
-  [ [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/23855673) | [BenthamScience](http://eurekaselect.com/112757) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/23855673/) | [BenthamScience](https://doi.org/10.2174/09298665113209990050) ]
 
 <a id="content_1_13"></a>
 
@@ -148,7 +162,7 @@ NVIDIA Application Catalogにも掲載されています：<https://www.nvidia.c
 rPSCと呼ばれる独自の形状相補性スコアモデルをベースとし，静電相互作用や脱水和自由エネルギーをモデル化した，高速に計算可能なスコアモデルを提案しています．
 
 - **Masahito Ohue**, Yuri Matsuzaki, Takashi Ishida, Yutaka Akiyama: "Improvement of the Protein-Protein Docking Prediction by Introducing a Simple Hydrophobic Interaction Model: an Application to Interaction Pathway Analysis", *In Proceedings of The 7th IAPR International Conference on Pattern Recognition in Bioinformatics (PRIB2012), Lecture Notes in Bioinformatics 7632*, 178-187, Springer Heidelberg, 2012.  
-  [ [SpringerLink](http://link.springer.com/chapter/10.1007%2F978-3-642-34123-6_16) | [Slide](https://dl.dropbox.com/u/342898/slide/prib2012.pdf) | [Streaming(e-Bio)](http://dna02.bio.kyutech.ac.jp/e-bio/lectures/detail/123) ]
+  [ [SpringerLink](https://doi.org/10.1007/978-3-642-34123-6_16) | [Slide](https://www.bi.cs.titech.ac.jp/~ohue/slide/prib2012.pdf) | [Streaming(e-Bio)](http://dna02.bio.kyutech.ac.jp/e-bio/lectures/detail/123) ]
 
 <a id="content_1_14"></a>
 
@@ -158,10 +172,10 @@ rPSCと呼ばれる独自の形状相補性スコアモデルをベースとし�
 
 - **Masahito Ohue**†, Takehiro Shimoda†, Shuji Suzuki, Yuri Matsuzaki, Takashi Ishida, Yutaka Akiyama: "MEGADOCK 4.0: an ultra–high-performance protein–protein docking software for heterogeneous supercomputers", *Bioinformatics*, **30**(22): 3281-3283, 2014.
     
-  [ [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/25100686) | [Oxford](http://dx.doi.org/10.1093/bioinformatics/btu532) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/25100686/) | [Oxford](https://doi.org/10.1093/bioinformatics/btu532) ]
 - Yuri Matsuzaki, Nobuyuki Uchikoga, **Masahito Ohue**, Takehiro Shimoda, Toshiyuki Sato, Takashi Ishida, Yutaka Akiyama: "MEGADOCK 3.0: A high-performance protein-protein interaction prediction software using hybrid parallel computing for petascale supercomputing environments", *Source Code for Biology and Medicine*, **8**(1): 18, 2013.
     
-  [ [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/24004986) | [BioMedCentral](http://www.scfbm.org/content/8/1/18/) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/24004986/) | [BioMedCentral](https://doi.org/10.1186/1751-0473-8-18) ]
 
 <a id="content_1_15"></a>
 
@@ -173,8 +187,8 @@ rPSCと呼ばれる独自の形状相補性スコアモデルをベースとし�
 
 - **Masahito Ohue**†, Yuri Matsuzaki†, Nobuyuki Uchikoga, Takashi Ishida, Yutaka Akiyama: "MEGADOCK: An all-to-all protein-protein interaction prediction system using tertiary structure data", *Protein and Peptide Letters*, **21**(8): 766-778, 2014.
     
-  [ [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/23855673) | [BenthamScience](http://eurekaselect.com/112757) ]
-- **大上雅史**, 松崎由理, 松��裕介, 佐藤智之, 秋山泰: “MEGADOCK：立体構造情報からの網羅的タンパク質間相互作用予測とそのシステム生物学への応用”, *情報処理学会論文誌 数理モデル化と応用*, **3**(3): 91-106, 2010.
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/23855673/) | [BenthamScience](https://doi.org/10.2174/09298665113209990050) ]
+- **大上雅史**, 松崎由理, 松﨑裕介, 佐藤智之, 秋山泰: “MEGADOCK：立体構造情報からの網羅的タンパク質間相互作用予測とそのシステム生物学への応用”, *情報処理学会論文誌 数理モデル化と応用*, **3**(3): 91-106, 2010.
     
   [ [IPSJ Digital Library](https://ipsj.ixsq.nii.ac.jp/ej/?action=pages_view_main&active_action=repository_view_main_item_detail&item_id=70731&item_no=1&page_id=13&block_id=8) ]
 
@@ -189,7 +203,7 @@ rPSCと呼ばれる独自の形状相補性スコアモデルをベースとし�
 - **Masahito Ohue**, Yuri Matsuzaki, Yutaka Akiyama: "Docking-calculation-based Method for Predicting Protein-RNA Interactions",
   *Genome Informatics*, **25**(1): 25-39, Aug 3 2011.
     
-  [ [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/22230937) | [J-stage](https://www.jstage.jst.go.jp/article/gi/25/1/25_1_25/_article) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/22230937/) | [J-stage](https://www.jstage.jst.go.jp/article/gi/25/1/25_1_25/_article) ]
 
 <a id="content_1_17"></a>
 
@@ -212,7 +226,7 @@ rPSCと呼ばれる独自の形状相補性スコアモデルをベースとし�
 
 - Yuri Matsuzaki†, **Masahito Ohue**†, Nobuyuki Uchikoga, Yutaka Akiyama: "Protein-protein interaction network prediction by using rigid-body docking tools: application to bacterial chemotaxis", *Protein and Peptide Letters*, **21**(8): 790-798, 2014.
     
-  [ [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/23855669) | [BenthamScience](http://eurekaselect.com/112775) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/23855669/) | [BenthamScience](http://eurekaselect.com/112775) ]
 
 <a id="content_1_18"></a>
 
@@ -230,4 +244,4 @@ rPSCと呼ばれる独自の形状相補性スコアモデルをベースとし�
 
 - **Masahito Ohue**, Yuri Matsuzaki, Takehiro Shimoda, Takashi Ishida, Yutaka Akiyama: "Highly Precise Protein-Protein Interaction Prediction Based on Consensus Between Template-Based and *de Novo* Docking Methods", *BMC Proceedings*, **7**(Suppl 7): S6, 2013.
     
-  [ [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/24564962) | [BioMedCentral](http://www.biomedcentral.com/1753-6561/7/S7/S6) ]
+  [ [PubMed](https://pubmed.ncbi.nlm.nih.gov/24564962/) | [BioMedCentral](http://www.biomedcentral.com/1753-6561/7/S7/S6) ]

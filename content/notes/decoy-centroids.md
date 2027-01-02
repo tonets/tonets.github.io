@@ -233,24 +233,25 @@ PyMOL> showdecoys("1ACB")
 
 ### 1ACBで実例 <a id="wedb4bef"></a>
 
-ZLAB Protein-Protein Dockign Benchmark (<http://zlab.umassmed.edu/benchmark/)> の1ACB(bound)で実際に実行してみます．  
-1ACB_r_b.pdbと1ACB_l_b.pdbはエレメント列がないので，最初にpdbclean.pdbをかけています．  
+[ZLAB Protein-Protein Docking Benchmark](https://zlab.umassmed.edu/benchmark/) の1ACB(bound)で実際に実行してみます．\
+1ACB_r_b.pdbと1ACB_l_b.pdbはエレメント列がないので，最初にpdbclean.pyをかけています．\
 ドッキングにはMEGADOCK 4.0を使っています．
 
-**�� PDBを綺麗にして，MEGADOCK，decoyのpdb生成**
+<strong>① PDBを綺麗にして，MEGADOCK，decoyのpdb生成</strong>
 
 ```
-$ python pdbclean.py 
+$ python pdbclean.py 1ACB_r_b.pdb
+$ python pdbclean.py 1ACB_l_b.pdb
 $ ./megadock -R 1ACB_r_b.pdb -L 1ACB_l_b.pdb -o 1ACB_b.out
 $ for i (`seq 1 2000`) ./decoygen 1ACB_l_b.$i.pdb 1ACB_l_b.pdb 1ACB_b.out $i
 ```
 
 （1ACB_l_b.1.pdbから1ACB_l_b.2000.pdbができます．）
 
-**�� 重心座標の計算，鉄原子に置き換えたPDBの生成**
+<strong>② 重心座標の計算，鉄原子に置き換えたPDBの生成</strong>
 
 ```
-$ for i (`seq 1 2000`) { bash cmcoord.sh 1ACB_l.$i.pdb; } > 1ACB_Centers.csv
+$ for i (`seq 1 2000`) { bash cmcoord.sh 1ACB_l_b.$i.pdb; } > 1ACB_Centers.csv
 ```
 
 （少し時間がかかります．お茶でも淹れましょう．）
@@ -259,7 +260,7 @@ $ for i (`seq 1 2000`) { bash cmcoord.sh 1ACB_l.$i.pdb; } > 1ACB_Centers.csv
 $ python pdbcm.py 1ACB_Centers.csv > 1ACB_Centers.pdb
 ```
 
-**�� PyMOLでの表示**  
+<strong>③ PyMOLでの表示</strong>\
 PyMOLを開きます．（カレントディレクトリに該当のpdbがあるものとします．）
 
 ```
@@ -275,17 +276,11 @@ PyMOL> showdecoys("1ACB")
 
 ### ファイル，関連ツール一覧 <a id="a4a7ab47"></a>
 
-- MEGADOCK <http://www.bi.cs.titech.ac.jp/megadock>
+- MEGADOCK <https://github.com/akiyamalab/MEGADOCK>
 - ZDOCK <http://zdock.umassmed.edu/software/>
 - PDB-Tools <https://code.google.com/p/pdb-tools/>
 - Biopython <http://biopython.org>
-- スクリプト [ [まとめてダウンロード](/) ]
-  もしくは
-
-  ```
-  wget http://www.bi.cs.titech.ac.jp/~ohue/script/centermass.zip
-  ```
-
+- [本文に掲載したスクリプト4点をまとめてダウンロード（ZIP）](/assets/centermass.zip)
   - cmcoord.sh
   - pdbclean.py
   - pdbcm.py
