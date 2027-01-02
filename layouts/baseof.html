@@ -5,7 +5,7 @@
 <html lang="{{ $lang }}">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | Masahito Ohue{{ end }}</title>
+<title>{{ if .IsHome }}{{ .Site.Title }}{{ else if .Params.home }}{{ .Title }} | Institute of Science Tokyo{{ else }}{{ .Title }} | Masahito Ohue{{ end }}</title>
 <meta name="description" content="{{ if eq $lang "en" }}Personal website of Masahito Ohue, Associate Professor at Institute of Science Tokyo. Research, publications, and profile.{{ else }}{{ .Description | default .Site.Params.description }}{{ end }}">
 <meta name="color-scheme" content="light"><link rel="stylesheet" href="{{ "assets/site.css" | relURL }}?v={{ readFile "static/assets/site.css" | sha256 }}">
 <link rel="icon" href="{{ "favicon.ico" | relURL }}?v=ohuelab" sizes="any">
